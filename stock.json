@@ -320,6 +320,10 @@
     {
       "sourceId": 16248320360835,
       "removedAt": "2026-11-17T13:02:55.312Z"
+    },
+    {
+      "sourceId": 16066340323715,
+      "removedAt": "2026-11-17T15:03:00.487Z"
     }
   ],
   "products": [
@@ -499,36 +503,6 @@
       "score": 70,
       "views": 2,
       "addedAt": "2026-10-16T18:32:55.010Z",
-      "soldAt": null,
-      "carriedOver": false,
-      "manualPick": true
-    },
-    {
-      "id": 16066340323715,
-      "sourceId": 16066340323715,
-      "name": "The North Face Denali Camo Fleece Jacket - Large Black Polyester",
-      "price": 82,
-      "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/4D5E856E-C895-49E6-B4B4-CFABC4C516AE.webp?v=1783002269",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/4D5E856E-C895-49E6-B4B4-CFABC4C516AE.webp?v=1783002269",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/336F6D04-177E-4146-8013-53F2DD598982.webp?v=1783002269",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/740B5004-C9F1-4E6F-94A9-2AAC5D700E4B.webp?v=1783002270"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/the-north-face-fleece-jacket-mens-black-large-105401-a",
-      "brand": "The North Face",
-      "material": "Polyester",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 12,
-      "views": 2,
-      "addedAt": "2026-10-17T10:00:32.778Z",
       "soldAt": null,
       "carriedOver": false,
       "manualPick": true
