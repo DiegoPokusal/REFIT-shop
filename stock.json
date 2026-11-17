@@ -2,30 +2,6 @@
   "lastCycleAt": "2026-11-12T22:01:04.993Z",
   "removedHistory": [
     {
-      "sourceId": 16376841404803,
-      "removedAt": "2026-10-14T07:30:13.189Z"
-    },
-    {
-      "sourceId": 16376841568643,
-      "removedAt": "2026-10-14T07:30:13.189Z"
-    },
-    {
-      "sourceId": 16376835473795,
-      "removedAt": "2026-10-14T19:32:48.679Z"
-    },
-    {
-      "sourceId": 16376752341379,
-      "removedAt": "2026-10-14T19:32:48.679Z"
-    },
-    {
-      "sourceId": 16175520940419,
-      "removedAt": "2026-10-17T10:00:16.628Z"
-    },
-    {
-      "sourceId": 16376742543747,
-      "removedAt": "2026-10-17T10:00:32.778Z"
-    },
-    {
       "sourceId": 16359413252483,
       "removedAt": "2026-10-18T15:32:30.377Z"
     },
@@ -340,6 +316,10 @@
     {
       "sourceId": 16416600555907,
       "removedAt": "2026-11-12T22:01:53.758Z"
+    },
+    {
+      "sourceId": 16248320360835,
+      "removedAt": "2026-11-17T13:02:55.312Z"
     }
   ],
   "products": [
@@ -931,35 +911,6 @@
       "carriedOver": false
     },
     {
-      "id": 16248321016195,
-      "sourceId": 16248321016195,
-      "name": "The North Face Waterproof Jacket - Large Navy Gore-Tex",
-      "price": 118,
-      "sourcePrice": 84.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/56BF125A-ADF0-497B-9725-EAFADB7AFB20.webp?v=1786716227",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/56BF125A-ADF0-497B-9725-EAFADB7AFB20.webp?v=1786716227",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0370CA99-467C-4764-9434-532F97365E34.webp?v=1786716227",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/12ED34CD-A70C-4544-B9BE-93C4978DEF69.webp?v=1786716227"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/the-north-face-waterproof-jacket-mens-navy-large-117644-a",
-      "brand": "The North Face",
-      "material": "Gore-Tex",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "premium",
-      "status": "available",
-      "score": 80,
-      "views": 1,
-      "addedAt": "2026-09-13T11:21:57.671Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
       "id": 16347716452739,
       "sourceId": 16347716452739,
       "name": "Stussy Graphic T-Shirt - Large Navy Cotton",
@@ -1078,6 +1029,35 @@
       "soldAt": null,
       "carriedOver": false,
       "manualPick": true
+    },
+    {
+      "id": 16248321016195,
+      "sourceId": 16248321016195,
+      "name": "The North Face Waterproof Jacket - Large Navy Gore-Tex",
+      "price": 118,
+      "sourcePrice": 84.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/56BF125A-ADF0-497B-9725-EAFADB7AFB20.webp?v=1786716227",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/56BF125A-ADF0-497B-9725-EAFADB7AFB20.webp?v=1786716227",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0370CA99-467C-4764-9434-532F97365E34.webp?v=1786716227",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/12ED34CD-A70C-4544-B9BE-93C4978DEF69.webp?v=1786716227"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "jacket",
+      "url": "https://www.thrifted.com/products/the-north-face-waterproof-jacket-mens-navy-large-117644-a",
+      "brand": "The North Face",
+      "material": "Gore-Tex",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "premium",
+      "status": "unavailable",
+      "score": 80,
+      "views": 1,
+      "addedAt": "2026-09-13T11:21:57.671Z",
+      "soldAt": "2026-11-17T13:02:55.295Z",
+      "carriedOver": false
     },
     {
       "id": 16112455811459,
@@ -1343,35 +1323,6 @@
       "views": 3,
       "addedAt": "2026-09-13T12:01:06.082Z",
       "soldAt": "2026-09-21T14:30:06.117Z",
-      "carriedOver": false
-    },
-    {
-      "id": 16248320360835,
-      "sourceId": 16248320360835,
-      "name": "80S Made In USA The North Face Gore-Tex Waterproof Jacket - Large Blue Gore-Tex",
-      "price": 175,
-      "sourcePrice": 112.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/F4EB003C-982B-4966-8D0A-7BC07C3A47B3.webp?v=1786716211",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F4EB003C-982B-4966-8D0A-7BC07C3A47B3.webp?v=1786716211",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F5CE8C13-6671-4917-A369-7F87A799F00A.webp?v=1786716211",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F1C38618-7728-4FFC-8EEB-7687A3396834.webp?v=1786716211"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/80s-made-in-usa-the-north-face-waterproof-jacket-mens-blue-large-117643-a",
-      "brand": "The North Face",
-      "material": "Gore-Tex",
-      "era": "1980S",
-      "condition": "Very Good",
-      "tier": "premium",
-      "status": "unavailable",
-      "score": 93,
-      "views": 1,
-      "addedAt": "2026-09-13T10:00:41.405Z",
-      "soldAt": "2026-09-13T10:30:08.477Z",
       "carriedOver": false
     }
   ]
