@@ -1,62 +1,6 @@
 {
-  "lastCycleAt": "2026-11-27T23:01:34.276Z",
+  "lastCycleAt": "2026-12-02T23:03:05.860Z",
   "removedHistory": [
-    {
-      "sourceId": 16115043565955,
-      "removedAt": "2026-10-30T22:31:13.865Z"
-    },
-    {
-      "sourceId": 16388851138947,
-      "removedAt": "2026-11-01T23:32:27.526Z"
-    },
-    {
-      "sourceId": 16373353775491,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16373353218435,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16373353513347,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388851073411,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388850418051,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388875157891,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388840227203,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388841374083,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388838621571,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16359174340995,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388833542531,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
-    {
-      "sourceId": 16388838949251,
-      "removedAt": "2026-11-02T21:34:22.103Z"
-    },
     {
       "sourceId": 16417722466691,
       "removedAt": "2026-11-04T14:01:07.644Z"
@@ -340,6 +284,54 @@
     {
       "sourceId": 16443767751043,
       "removedAt": "2026-11-27T23:02:21.264Z"
+    },
+    {
+      "sourceId": 16446819631491,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16446416781699,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16446415143299,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16449511260547,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16450913632643,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16450913304963,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16443767521667,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16449505657219,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16449442021763,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16443670364547,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16450913108355,
+      "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16450909241731,
+      "removedAt": "2026-12-02T23:03:52.368Z"
     }
   ],
   "products": [
@@ -494,109 +486,22 @@
       "manualPick": true
     },
     {
-      "id": 16446819631491,
-      "sourceId": 16446819631491,
-      "name": "Made In USA, Bobby Labonte Fruit Of The Loom Nascar T-Shirt - Medium White Cotton",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/FBF694D2-6850-446D-BB9B-A00770057A68.webp?v=1795190112",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/FBF694D2-6850-446D-BB9B-A00770057A68.webp?v=1795190112",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/CC66A6A6-1582-4BA8-BB4B-225B0BFAC396.webp?v=1795190112",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/B24A7C7D-AE07-4357-AA4E-97E04E2557DE.webp?v=1795190112"
-      ],
-      "sizes": [
-        "Medium"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/made-in-usa-bobby-labonte-fruit-of-the-loom-t-shirt-mens-white-medium-134590-a",
-      "brand": "Fruit Of The Loom",
-      "material": "Cotton",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 63,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16446416781699,
-      "sourceId": 16446416781699,
-      "name": "Made In USA, New York Yankees Starter Mlb T-Shirt - Large White Cotton",
-      "price": 81,
-      "sourcePrice": 47.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/EFCCD083-330C-4E9F-B09A-DB0BED29E13F.webp?v=1795177681",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/EFCCD083-330C-4E9F-B09A-DB0BED29E13F.webp?v=1795177681",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8D558637-4987-4353-AF92-2E20D28D903E.webp?v=1795177681",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/BFEB9D5A-993F-4839-8C2D-612E9D7510B8.webp?v=1795177681"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/made-in-usa-new-york-yankees-starter-t-shirt-mens-white-large-134279-a",
-      "brand": "Starter",
-      "material": "Cotton",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 58,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16446415143299,
-      "sourceId": 16446415143299,
-      "name": "Made In USA, Denver Broncos Starter Nfl T-Shirt - Large Orange Cotton",
-      "price": 79,
-      "sourcePrice": 45.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/C6D75DC4-C9C0-4B6D-A428-2907B60D3035.webp?v=1795177634",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C6D75DC4-C9C0-4B6D-A428-2907B60D3035.webp?v=1795177634",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9CB790E4-B64D-4DB5-8D27-901E81B34A26.webp?v=1795177634",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/7BD5A093-9677-4D03-9CF6-80BC2AA590B0.webp?v=1795177634"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/made-in-usa-denver-broncos-starter-t-shirt-mens-orange-large-134264-a",
-      "brand": "Starter",
-      "material": "Cotton",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 57,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16449511260547,
-      "sourceId": 16449511260547,
-      "name": "Carhartt Spellout Long Sleeve T-Shirt - Medium Red Cotton",
+      "id": 16449508180355,
+      "sourceId": 16449508180355,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Large Navy Cotton",
       "price": 82,
       "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/FF705A7F-C91B-4CCE-A63C-EEDFF907C1ED.webp?v=1795453735",
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/ECAFDD4B-3A33-470D-BA67-1692A579743A.webp?v=1795453609",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/FF705A7F-C91B-4CCE-A63C-EEDFF907C1ED.webp?v=1795453735",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0A3EDE03-2FD1-4C1E-A87C-7B77FF66F058.webp?v=1795453735",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C4A25DDC-70CA-4628-89D0-48CF9ECF248D.webp?v=1795453736"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/ECAFDD4B-3A33-470D-BA67-1692A579743A.webp?v=1795453609",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C2D88A03-A6F2-40E1-B9A0-052E85D7F20E.webp?v=1795453609",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/08491BCC-2010-45B4-998B-819C08BEC9DA.webp?v=1795453609"
       ],
       "sizes": [
-        "Medium"
+        "Large"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-red-medium-136745-a",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-navy-large-136704-a",
       "brand": "Carhartt",
       "material": "Cotton",
       "era": "2000S",
@@ -605,239 +510,123 @@
       "status": "available",
       "score": 54,
       "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
+      "addedAt": "2026-12-02T23:03:52.368Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16450913632643,
-      "sourceId": 16450913632643,
-      "name": "Patagonia Sweatshirt - Small Blue Cotton",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/E22456F9-F268-4CD0-AD12-1D4ADB2E8F95.webp?v=1795542998",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E22456F9-F268-4CD0-AD12-1D4ADB2E8F95.webp?v=1795542998",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/82F01564-2CFF-4BF2-BCE7-EF577385EF8F.webp?v=1795542998",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1238B4B7-513F-4234-B95A-D30046D4B1DA.webp?v=1795542998"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/patagonia-sweatshirt-mens-blue-small-137455-a",
-      "brand": "Patagonia",
-      "material": "Cotton",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 50,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16450913304963,
-      "sourceId": 16450913304963,
-      "name": "Patagonia Sweatshirt - Large Grey Cotton",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/F834CF93-0EFF-4196-B143-85D787FAF870.webp?v=1795542982",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F834CF93-0EFF-4196-B143-85D787FAF870.webp?v=1795542982",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/50BA5345-EA3C-44FF-9170-D7616EDA36B3.webp?v=1795542982",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/88F7637A-7CA8-4A43-B712-B9797F52498F.webp?v=1795542983"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/patagonia-sweatshirt-mens-grey-large-137450-a",
-      "brand": "Patagonia",
-      "material": "Cotton",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 50,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16443767521667,
-      "sourceId": 16443767521667,
-      "name": "Made In USA Lee Sweatshirt - Large Beige Cotton Blend",
+      "id": 16449507524995,
+      "sourceId": 16449507524995,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Small Burgundy Cotton",
       "price": 82,
       "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/49CE5F1D-D154-46B7-AEB0-130A22F1ECA4.webp?v=1794934194",
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/288AD0EB-3168-4A7F-ADB9-4349ED1FAC22.webp?v=1795453563",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/49CE5F1D-D154-46B7-AEB0-130A22F1ECA4.webp?v=1794934194",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/797FD708-4E08-4104-8B57-59A1ED326FF6.webp?v=1794934194",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/ABE2DCEB-4CE0-4C80-AAB7-6B3E617CB646.webp?v=1794934194"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/288AD0EB-3168-4A7F-ADB9-4349ED1FAC22.webp?v=1795453563",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C0F2B9FB-6445-47EE-B1D8-20E83E050D8B.webp?v=1795453563",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/6D10CF68-0155-42B2-B935-4F8F7B5576D0.webp?v=1795453563"
       ],
       "sizes": [
-        "Large"
+        "Small"
       ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/made-in-usa-lee-sweatshirt-mens-beige-large-130639-a",
-      "brand": "Lee",
-      "material": "Cotton Blend",
-      "era": "1990S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 47,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16449505657219,
-      "sourceId": 16449505657219,
-      "name": "Tommy Hilfiger Checked Gilet - Large Blue Wool Blend",
-      "price": 81,
-      "sourcePrice": 47.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/997CB99D-380B-4B4B-9567-726B9A172F3E.webp?v=1795453464",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/997CB99D-380B-4B4B-9567-726B9A172F3E.webp?v=1795453464",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5B9BE0D7-3241-44BC-9035-3582A4743136.webp?v=1795453464",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/3F55214B-B386-4CC4-A004-A99C3E6630D1.webp?v=1795453464"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/tommy-hilfiger-gilet-mens-blue-large-136638-a",
-      "brand": "Tommy Hilfiger",
-      "material": "Wool Blend",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 45,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16449442021763,
-      "sourceId": 16449442021763,
-      "name": "Tommy Hilfiger Spellout Hoodie - Large Green Cotton",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/2E94CF4D-F554-4252-B56A-B87A7FC366B5.webp?v=1795450043",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/2E94CF4D-F554-4252-B56A-B87A7FC366B5.webp?v=1795450043",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/4084C43D-8DDD-4B57-B5E9-67E8D813ED9C.webp?v=1795450043",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/71201F10-F3B0-4DAA-B50B-E4052BE9F5AB.webp?v=1795450043"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/tommy-hilfiger-hoodie-mens-green-large-134818-a",
-      "brand": "Tommy Hilfiger",
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-burgundy-small-136690-a",
+      "brand": "Carhartt",
       "material": "Cotton",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 43,
+      "score": 54,
       "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
+      "addedAt": "2026-12-02T23:03:52.368Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16443670364547,
-      "sourceId": 16443670364547,
-      "name": "The North Face Spellout Hoodie - Small Grey Cotton Blend",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/3446B1F7-2DF7-46F5-ADAC-3299838BE2D5.webp?v=1794930157",
+      "id": 16449507492227,
+      "sourceId": 16449507492227,
+      "name": "Carhartt Graphic Long Sleeve T-Shirt - Medium Blue Cotton",
+      "price": 82,
+      "sourcePrice": 48.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/BB91C839-FFD0-41FF-8C50-E51F12EB6C6E.webp?v=1795453560",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/3446B1F7-2DF7-46F5-ADAC-3299838BE2D5.webp?v=1794930157",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/02245E63-2C04-4BD4-A1DC-4C560437CE68.webp?v=1794930157",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/34215348-0A6C-4BAA-9867-0B6EC0148F22.webp?v=1794930157"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/the-north-face-hoodie-mens-grey-small-130616-a",
-      "brand": "The North Face",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 43,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16450913108355,
-      "sourceId": 16450913108355,
-      "name": "Patagonia Hoodie - Small Orange Cotton",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/0DD7158F-8516-46DF-8D94-58FF7C4825C3.webp?v=1795542970",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0DD7158F-8516-46DF-8D94-58FF7C4825C3.webp?v=1795542970",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/D3F2B3D2-B727-493C-BB0A-9CB12739F611.webp?v=1795542970",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F0B8C503-4DBA-4ABF-99E1-15C80F4A4F40.webp?v=1795542970"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/patagonia-hoodie-mens-orange-small-137446-a",
-      "brand": "Patagonia",
-      "material": "Cotton",
-      "era": "2000S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 43,
-      "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16450909241731,
-      "sourceId": 16450909241731,
-      "name": "Gore-Tex Adidas Jacket - Medium White Gore-Tex",
-      "price": 79,
-      "sourcePrice": 45.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/EE617192-2779-4793-BD5F-B17BEF9A097E.webp?v=1795542692",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/EE617192-2779-4793-BD5F-B17BEF9A097E.webp?v=1795542692",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/23C9F63D-AB5D-410C-BF0C-8C0F42E84462.webp?v=1795542692",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/516F65E5-CA41-410D-B2A2-93AD05F087FF.webp?v=1795542692"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/BB91C839-FFD0-41FF-8C50-E51F12EB6C6E.webp?v=1795453560",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/3458CA34-21E7-4FDA-872C-0C7B036DDE9D.webp?v=1795453560",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5486186A-4037-4D57-9D46-1F7FCE5620D0.webp?v=1795453560"
       ],
       "sizes": [
         "Medium"
       ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/gore-tex-adidas-jacket-mens-white-medium-137538-a",
-      "brand": "Adidas",
-      "material": "Gore-Tex",
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-blue-medium-136689-a",
+      "brand": "Carhartt",
+      "material": "Cotton",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 42,
+      "score": 54,
       "views": 0,
-      "addedAt": "2026-11-27T23:02:21.264Z",
+      "addedAt": "2026-12-02T23:03:52.368Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16450916843907,
+      "sourceId": 16450916843907,
+      "name": "Patagonia Graphic Long Sleeve T-Shirt - Medium White Cotton",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/A7AEADAC-BD29-4CCF-8772-5F1C9715E041.webp?v=1795543189",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/A7AEADAC-BD29-4CCF-8772-5F1C9715E041.webp?v=1795543189",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/3B6F6771-706F-45D6-B328-30A149EA03A2.webp?v=1795543189",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0C1FF8FB-F329-435C-B17D-251D3568917F.webp?v=1795543189"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/patagonia-long-sleeve-t-shirt-mens-white-medium-137475-a",
+      "brand": "Patagonia",
+      "material": "Cotton",
+      "era": "2020S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 51,
+      "views": 0,
+      "addedAt": "2026-12-02T23:03:52.368Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16449443987843,
+      "sourceId": 16449443987843,
+      "name": "Patagonia Hoodie - Large Black Polyester",
+      "price": 85,
+      "sourcePrice": 51.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1BF97824-EE5C-4382-B291-08C9DF3E3176.webp?v=1795450147",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1BF97824-EE5C-4382-B291-08C9DF3E3176.webp?v=1795450147",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/55E87641-BEC3-4BE9-BDE8-07D7F4FC2B25.webp?v=1795450147",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/00B08C4B-BDAE-410A-936A-64E5CBF5B203.webp?v=1795450147"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/patagonia-hoodie-mens-black-large-134852-a",
+      "brand": "Patagonia",
+      "material": "Polyester",
+      "era": "2000S",
+      "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 43,
+      "views": 0,
+      "addedAt": "2026-12-02T23:03:52.368Z",
       "soldAt": null,
       "carriedOver": false
     },
