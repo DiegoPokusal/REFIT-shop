@@ -1,58 +1,6 @@
 {
-  "lastCycleAt": "2026-12-02T23:03:05.860Z",
+  "lastCycleAt": "2026-12-07T23:03:37.515Z",
   "removedHistory": [
-    {
-      "sourceId": 16417722466691,
-      "removedAt": "2026-11-04T14:01:07.644Z"
-    },
-    {
-      "sourceId": 16416609042819,
-      "removedAt": "2026-11-06T01:00:21.462Z"
-    },
-    {
-      "sourceId": 16417694122371,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16417691173251,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16416410993027,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16416601112963,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16373570994563,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16373352497539,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16388851007875,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16347776811395,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16417721876867,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16388850778499,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
-    {
-      "sourceId": 16417693598083,
-      "removedAt": "2026-11-07T21:35:11.137Z"
-    },
     {
       "sourceId": 16425082651011,
       "removedAt": "2026-11-08T09:02:35.611Z"
@@ -332,6 +280,26 @@
     {
       "sourceId": 16450909241731,
       "removedAt": "2026-12-02T23:03:52.368Z"
+    },
+    {
+      "sourceId": 16449508180355,
+      "removedAt": "2026-12-07T23:04:24.285Z"
+    },
+    {
+      "sourceId": 16449507524995,
+      "removedAt": "2026-12-07T23:04:24.285Z"
+    },
+    {
+      "sourceId": 16449507492227,
+      "removedAt": "2026-12-07T23:04:24.285Z"
+    },
+    {
+      "sourceId": 16450916843907,
+      "removedAt": "2026-12-07T23:04:24.285Z"
+    },
+    {
+      "sourceId": 16449443987843,
+      "removedAt": "2026-12-07T23:04:24.285Z"
     }
   ],
   "products": [
@@ -486,147 +454,234 @@
       "manualPick": true
     },
     {
-      "id": 16449508180355,
-      "sourceId": 16449508180355,
-      "name": "Carhartt Spellout Long Sleeve T-Shirt - Large Navy Cotton",
-      "price": 82,
-      "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/ECAFDD4B-3A33-470D-BA67-1692A579743A.webp?v=1795453609",
+      "id": 16463134884227,
+      "sourceId": 16463134884227,
+      "name": "Battle Born; Carson City, Nevada Harley Davidson V-Neck T-Shirt - Small Blue Polyester Blend",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/E5F0DD46-5051-4E00-A4DD-13FF7032D40C.webp?v=1796402857",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/ECAFDD4B-3A33-470D-BA67-1692A579743A.webp?v=1795453609",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C2D88A03-A6F2-40E1-B9A0-052E85D7F20E.webp?v=1795453609",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/08491BCC-2010-45B4-998B-819C08BEC9DA.webp?v=1795453609"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-navy-large-136704-a",
-      "brand": "Carhartt",
-      "material": "Cotton",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 54,
-      "views": 0,
-      "addedAt": "2026-12-02T23:03:52.368Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16449507524995,
-      "sourceId": 16449507524995,
-      "name": "Carhartt Spellout Long Sleeve T-Shirt - Small Burgundy Cotton",
-      "price": 82,
-      "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/288AD0EB-3168-4A7F-ADB9-4349ED1FAC22.webp?v=1795453563",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/288AD0EB-3168-4A7F-ADB9-4349ED1FAC22.webp?v=1795453563",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C0F2B9FB-6445-47EE-B1D8-20E83E050D8B.webp?v=1795453563",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/6D10CF68-0155-42B2-B935-4F8F7B5576D0.webp?v=1795453563"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E5F0DD46-5051-4E00-A4DD-13FF7032D40C.webp?v=1796402857",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/61384DFC-3154-4855-B5AE-80EEF0EC2030.webp?v=1796402857",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/B8FB441A-F881-4B29-AF66-E2998F623E6F.webp?v=1796402857"
       ],
       "sizes": [
         "Small"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-burgundy-small-136690-a",
-      "brand": "Carhartt",
-      "material": "Cotton",
+      "url": "https://www.thrifted.com/products/battle-born-carson-city-nevada-harley-davidson-t-shirt-womens-blue-small-140167-a",
+      "brand": "Harley Davidson",
+      "material": "Polyester Blend",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 54,
+      "score": 66,
       "views": 0,
-      "addedAt": "2026-12-02T23:03:52.368Z",
+      "addedAt": "2026-12-07T23:04:24.286Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16449507492227,
-      "sourceId": 16449507492227,
-      "name": "Carhartt Graphic Long Sleeve T-Shirt - Medium Blue Cotton",
-      "price": 82,
-      "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/BB91C839-FFD0-41FF-8C50-E51F12EB6C6E.webp?v=1795453560",
+      "id": 16463134491011,
+      "sourceId": 16463134491011,
+      "name": "Charleston, Sc Harley Davidson Graphic T-Shirt - Small Black Cotton",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/49C64015-4F8D-44F0-8123-9E3FED564FDC.webp?v=1796402819",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/BB91C839-FFD0-41FF-8C50-E51F12EB6C6E.webp?v=1795453560",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/3458CA34-21E7-4FDA-872C-0C7B036DDE9D.webp?v=1795453560",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5486186A-4037-4D57-9D46-1F7FCE5620D0.webp?v=1795453560"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/49C64015-4F8D-44F0-8123-9E3FED564FDC.webp?v=1796402819",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/F427EDFF-BA45-411A-983E-9A33D917EE00.webp?v=1796402819",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/FF564A1F-9D7E-4704-B999-2CDF0EFB9CC6.webp?v=1796402820"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/charleston-sc-harley-davidson-t-shirt-mens-black-small-140157-a",
+      "brand": "Harley Davidson",
+      "material": "Cotton",
+      "era": "2010S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 66,
+      "views": 0,
+      "addedAt": "2026-12-07T23:04:24.286Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16463134785923,
+      "sourceId": 16463134785923,
+      "name": "Vehicle Operations, York, Pa Harley Davidson Spellout Hoodie - Medium Orange Cotton Blend",
+      "price": 85,
+      "sourcePrice": 51.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/644BF2EC-DF6F-4B20-A27C-C11DF8A41946.webp?v=1796402849",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/644BF2EC-DF6F-4B20-A27C-C11DF8A41946.webp?v=1796402849",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/46738C86-7802-4418-B1A7-8FFA29A4C430.webp?v=1796402849",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9B052550-E598-45A4-BA7A-A00649F653DF.webp?v=1796402849"
       ],
       "sizes": [
         "Medium"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-blue-medium-136689-a",
-      "brand": "Carhartt",
-      "material": "Cotton",
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/vehicle-operations-york-pa-harley-davidson-hoodie-mens-orange-medium-140165-a",
+      "brand": "Harley Davidson",
+      "material": "Cotton Blend",
       "era": "2000S",
-      "condition": "Very Good",
+      "condition": "Good",
       "tier": "drops",
       "status": "available",
-      "score": 54,
+      "score": 65,
       "views": 0,
-      "addedAt": "2026-12-02T23:03:52.368Z",
+      "addedAt": "2026-12-07T23:04:24.286Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16450916843907,
-      "sourceId": 16450916843907,
-      "name": "Patagonia Graphic Long Sleeve T-Shirt - Medium White Cotton",
+      "id": 16463132328323,
+      "sourceId": 16463132328323,
+      "name": "American Tradition Guess T-Shirt - Large Grey Cotton",
       "price": 86,
       "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/A7AEADAC-BD29-4CCF-8772-5F1C9715E041.webp?v=1795543189",
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/BCF74C23-AD7B-4515-B48B-08F2388FADFF.webp?v=1796402640",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/A7AEADAC-BD29-4CCF-8772-5F1C9715E041.webp?v=1795543189",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/3B6F6771-706F-45D6-B328-30A149EA03A2.webp?v=1795543189",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0C1FF8FB-F329-435C-B17D-251D3568917F.webp?v=1795543189"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/BCF74C23-AD7B-4515-B48B-08F2388FADFF.webp?v=1796402640",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C0D7A97D-525D-48EC-965A-3F64FA773F4A.webp?v=1796402640",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/A8B709B8-6CB4-4589-BF65-CCFECB39F833.webp?v=1796402640"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/american-tradition-guess-t-shirt-mens-grey-large-140108-a",
+      "brand": "Guess",
+      "material": "Cotton",
+      "era": "1990S",
+      "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 59,
+      "views": 0,
+      "addedAt": "2026-12-07T23:04:24.286Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16452101734787,
+      "sourceId": 16452101734787,
+      "name": "Carhartt Spellout Hoodie - Medium Green Cotton Blend",
+      "price": 76,
+      "sourcePrice": 42.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/A364AB39-F10E-4452-9919-920493938A9B.webp?v=1795617053",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/A364AB39-F10E-4452-9919-920493938A9B.webp?v=1795617053",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0E5BD3DE-9EDD-426C-AB2C-DC7FBE62766D.webp?v=1795617053",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/B822ACEA-2801-41F6-A45D-7ABD7EA82B7E.webp?v=1795617054"
       ],
       "sizes": [
         "Medium"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/patagonia-long-sleeve-t-shirt-mens-white-medium-137475-a",
-      "brand": "Patagonia",
-      "material": "Cotton",
-      "era": "2020S",
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/carhartt-hoodie-mens-green-medium-138707-a",
+      "brand": "Carhartt",
+      "material": "Cotton Blend",
+      "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
       "score": 51,
       "views": 0,
-      "addedAt": "2026-12-02T23:03:52.368Z",
+      "addedAt": "2026-12-07T23:04:24.286Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16449443987843,
-      "sourceId": 16449443987843,
-      "name": "Patagonia Hoodie - Large Black Polyester",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1BF97824-EE5C-4382-B291-08C9DF3E3176.webp?v=1795450147",
+      "id": 16463132688771,
+      "sourceId": 16463132688771,
+      "name": "Guess Spellout T-Shirt - Medium White Cotton",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/534286F1-B087-4FA7-83D4-C24AB216B661.webp?v=1796402670",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1BF97824-EE5C-4382-B291-08C9DF3E3176.webp?v=1795450147",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/55E87641-BEC3-4BE9-BDE8-07D7F4FC2B25.webp?v=1795450147",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/00B08C4B-BDAE-410A-936A-64E5CBF5B203.webp?v=1795450147"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/534286F1-B087-4FA7-83D4-C24AB216B661.webp?v=1796402670",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/DEDE2CA8-6998-4770-8C47-297696C0B4A1.webp?v=1796402670",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9CF3329A-CD63-47D7-903B-6079A2901C19.webp?v=1796402671"
       ],
       "sizes": [
-        "Large"
+        "Medium"
       ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/patagonia-hoodie-mens-black-large-134852-a",
-      "brand": "Patagonia",
-      "material": "Polyester",
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/guess-t-shirt-mens-white-medium-140117-a",
+      "brand": "Guess",
+      "material": "Cotton",
       "era": "2000S",
       "condition": "Good",
       "tier": "drops",
       "status": "available",
+      "score": 49,
+      "views": 0,
+      "addedAt": "2026-12-07T23:04:24.286Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16463141339523,
+      "sourceId": 16463141339523,
+      "name": "Wrangler Checked Jacket - Large Grey Polyester",
+      "price": 81,
+      "sourcePrice": 47.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1134E1BB-2D1A-4E72-A1CF-4F62B434080F.webp?v=1796403339",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1134E1BB-2D1A-4E72-A1CF-4F62B434080F.webp?v=1796403339",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7506EED3-445D-4290-AA48-2BAA360D8B4E.webp?v=1796403339",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9055775E-9785-44A2-A27C-60938271A269.webp?v=1796403340"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "jacket",
+      "url": "https://www.thrifted.com/products/wrangler-jacket-mens-grey-large-140850-a",
+      "brand": "Wrangler",
+      "material": "Polyester",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 48,
+      "views": 0,
+      "addedAt": "2026-12-07T23:04:24.286Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16450940502403,
+      "sourceId": 16450940502403,
+      "name": "Chicago Bulls Nba Sweatshirt - Small Red Cotton",
+      "price": 80,
+      "sourcePrice": 46.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/29150442-4BF1-482E-81D8-6082AE04906C.webp?v=1795544696",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/29150442-4BF1-482E-81D8-6082AE04906C.webp?v=1795544696",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/58C2033B-9893-4157-B380-49A0F43D86DF.webp?v=1795544696",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1A3A1DF6-5D34-4653-BCC9-D7346846A341.webp?v=1795544697"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/chicago-bulls-nba-sweatshirt-mens-red-small-136984-a",
+      "brand": "NBA",
+      "material": "Cotton",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
       "score": 43,
       "views": 0,
-      "addedAt": "2026-12-02T23:03:52.368Z",
+      "addedAt": "2026-12-07T23:04:24.286Z",
       "soldAt": null,
       "carriedOver": false
     },
