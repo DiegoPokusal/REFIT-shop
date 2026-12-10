@@ -2,14 +2,6 @@
   "lastCycleAt": "2026-12-07T23:03:37.515Z",
   "removedHistory": [
     {
-      "sourceId": 16425082651011,
-      "removedAt": "2026-11-08T09:02:35.611Z"
-    },
-    {
-      "sourceId": 16425060729219,
-      "removedAt": "2026-11-08T14:34:44.362Z"
-    },
-    {
       "sourceId": 16115703939459,
       "removedAt": "2026-11-12T02:30:32.828Z"
     },
@@ -300,6 +292,10 @@
     {
       "sourceId": 16449443987843,
       "removedAt": "2026-12-07T23:04:24.285Z"
+    },
+    {
+      "sourceId": 16452101734787,
+      "removedAt": "2026-12-10T19:00:22.166Z"
     }
   ],
   "products": [
@@ -564,35 +560,6 @@
       "tier": "drops",
       "status": "available",
       "score": 59,
-      "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16452101734787,
-      "sourceId": 16452101734787,
-      "name": "Carhartt Spellout Hoodie - Medium Green Cotton Blend",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/A364AB39-F10E-4452-9919-920493938A9B.webp?v=1795617053",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/A364AB39-F10E-4452-9919-920493938A9B.webp?v=1795617053",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0E5BD3DE-9EDD-426C-AB2C-DC7FBE62766D.webp?v=1795617053",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/B822ACEA-2801-41F6-A45D-7ABD7EA82B7E.webp?v=1795617054"
-      ],
-      "sizes": [
-        "Medium"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/carhartt-hoodie-mens-green-medium-138707-a",
-      "brand": "Carhartt",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 51,
       "views": 0,
       "addedAt": "2026-12-07T23:04:24.286Z",
       "soldAt": null,
