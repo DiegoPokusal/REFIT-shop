@@ -1,54 +1,6 @@
 {
-  "lastCycleAt": "2026-12-07T23:03:37.515Z",
+  "lastCycleAt": "2026-12-12T23:31:21.419Z",
   "removedHistory": [
-    {
-      "sourceId": 16115703939459,
-      "removedAt": "2026-11-12T02:30:32.828Z"
-    },
-    {
-      "sourceId": 16425077244291,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16425081831811,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16423128465795,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16422529958275,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16425082880387,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16425080947075,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16425080684931,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16423021543811,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16416526369155,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16416601932163,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
-    {
-      "sourceId": 16416600555907,
-      "removedAt": "2026-11-12T22:01:53.758Z"
-    },
     {
       "sourceId": 16248320360835,
       "removedAt": "2026-11-17T13:02:55.312Z"
@@ -300,6 +252,34 @@
     {
       "sourceId": 15950881227139,
       "removedAt": "2026-12-10T23:01:32.285Z"
+    },
+    {
+      "sourceId": 16463134884227,
+      "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16463134491011,
+      "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16463134785923,
+      "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16463132328323,
+      "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16463132688771,
+      "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16463141339523,
+      "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16450940502403,
+      "removedAt": "2026-12-12T23:32:09.319Z"
     }
   ],
   "products": [
@@ -424,205 +404,350 @@
       "manualPick": true
     },
     {
-      "id": 16463134884227,
-      "sourceId": 16463134884227,
-      "name": "Battle Born; Carson City, Nevada Harley Davidson V-Neck T-Shirt - Small Blue Polyester Blend",
-      "price": 83,
-      "sourcePrice": 49.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/E5F0DD46-5051-4E00-A4DD-13FF7032D40C.webp?v=1796402857",
+      "id": 16471803527555,
+      "sourceId": 16471803527555,
+      "name": "Made In USA, Dale Earnhardt Sports Image T-Shirt - Medium White Cotton",
+      "price": 82,
+      "sourcePrice": 48.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/9162D85D-4DD7-4139-8EDF-E610A54389DA.webp?v=1796838209",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E5F0DD46-5051-4E00-A4DD-13FF7032D40C.webp?v=1796402857",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/61384DFC-3154-4855-B5AE-80EEF0EC2030.webp?v=1796402857",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/B8FB441A-F881-4B29-AF66-E2998F623E6F.webp?v=1796402857"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/battle-born-carson-city-nevada-harley-davidson-t-shirt-womens-blue-small-140167-a",
-      "brand": "Harley Davidson",
-      "material": "Polyester Blend",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 66,
-      "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16463134491011,
-      "sourceId": 16463134491011,
-      "name": "Charleston, Sc Harley Davidson Graphic T-Shirt - Small Black Cotton",
-      "price": 83,
-      "sourcePrice": 49.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/49C64015-4F8D-44F0-8123-9E3FED564FDC.webp?v=1796402819",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/49C64015-4F8D-44F0-8123-9E3FED564FDC.webp?v=1796402819",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F427EDFF-BA45-411A-983E-9A33D917EE00.webp?v=1796402819",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/FF564A1F-9D7E-4704-B999-2CDF0EFB9CC6.webp?v=1796402820"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/charleston-sc-harley-davidson-t-shirt-mens-black-small-140157-a",
-      "brand": "Harley Davidson",
-      "material": "Cotton",
-      "era": "2010S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 66,
-      "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16463134785923,
-      "sourceId": 16463134785923,
-      "name": "Vehicle Operations, York, Pa Harley Davidson Spellout Hoodie - Medium Orange Cotton Blend",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/644BF2EC-DF6F-4B20-A27C-C11DF8A41946.webp?v=1796402849",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/644BF2EC-DF6F-4B20-A27C-C11DF8A41946.webp?v=1796402849",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/46738C86-7802-4418-B1A7-8FFA29A4C430.webp?v=1796402849",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9B052550-E598-45A4-BA7A-A00649F653DF.webp?v=1796402849"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9162D85D-4DD7-4139-8EDF-E610A54389DA.webp?v=1796838209",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/18E2789C-35E0-4540-BC91-FC060F620C48.webp?v=1796838209",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5662FAFB-C99F-435A-A4FA-A12BFC146AC1.webp?v=1796838209"
       ],
       "sizes": [
         "Medium"
       ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/made-in-usa-dale-earnhardt-sports-image-t-shirt-mens-white-medium-141019-a",
+      "brand": "Sports Image",
+      "material": "Cotton",
+      "era": "1990S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 79,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16471817388419,
+      "sourceId": 16471817388419,
+      "name": "Made In USA, Packers, Brett Favre League Leader Nfl T-Shirt - Large Green Cotton",
+      "price": 82,
+      "sourcePrice": 48.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/6536867F-7F34-4A78-8D01-4DA777423796.webp?v=1796838730",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/6536867F-7F34-4A78-8D01-4DA777423796.webp?v=1796838730",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/98804F40-2E25-4FE4-BC42-0D3225C7A0F3.webp?v=1796838730",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0644361D-2127-494A-A291-F383EBFFA544.webp?v=1796838731"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/made-in-usa-packers-brett-favre-league-leader-t-shirt-mens-green-large-142094-a",
+      "brand": "League Leader",
+      "material": "Cotton",
+      "era": "1990S",
+      "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 72,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16471771873667,
+      "sourceId": 16471771873667,
+      "name": "Savannah, Georgia Harley Davidson Tie-Dye T-Shirt - Large Navy Cotton",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/4EFA315E-8A64-441D-8C35-2E8F2BF868DD.webp?v=1796837207",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/4EFA315E-8A64-441D-8C35-2E8F2BF868DD.webp?v=1796837207",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7D49E7BD-4863-4CC6-B194-C3D08E47FEE7.webp?v=1796837207",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/70434981-6488-4186-A6F3-789459911B4F.webp?v=1796837207"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/savannah-georgia-harley-davidson-t-shirt-mens-navy-large-141512-a",
+      "brand": "Harley Davidson",
+      "material": "Cotton",
+      "era": "1990S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 63,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16471827841411,
+      "sourceId": 16471827841411,
+      "name": "Nike T-Shirt - Large Red Cotton",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/4745C564-38F1-422F-B376-FA80EB2B31FD.webp?v=1796839147",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/4745C564-38F1-422F-B376-FA80EB2B31FD.webp?v=1796839147",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/F6B3962F-D1B5-4000-883C-EA0849A9AF30.webp?v=1796839148",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/A7E5CA2B-E4A1-441A-8BC5-276006680E08.webp?v=1796839148"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/nike-t-shirt-mens-red-large-142207-a",
+      "brand": "Nike",
+      "material": "Cotton",
+      "era": "1990S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 61,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16471808278915,
+      "sourceId": 16471808278915,
+      "name": "Nike Nfl T-Shirt - Medium Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/9E76B85C-DC0B-410B-9EF2-8CC69B5BC30B.webp?v=1796838413",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9E76B85C-DC0B-410B-9EF2-8CC69B5BC30B.webp?v=1796838413",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/828246B6-A28F-4BC7-A0DF-0231112AE94F.webp?v=1796838413",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C17BB6FF-F7C3-4107-B12C-2CF2366B7879.webp?v=1796838413"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/nike-t-shirt-mens-grey-medium-141137-a",
+      "brand": "Nike",
+      "material": "Cotton Blend",
+      "era": "1990S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 61,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16471858053507,
+      "sourceId": 16471858053507,
+      "name": "Ucla Russell Athletic College Hoodie - Small Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/E812B569-18B4-405F-A66A-AF2EA3590B6B.webp?v=1796839919",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E812B569-18B4-405F-A66A-AF2EA3590B6B.webp?v=1796839919",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2C4205BD-C9AF-4D26-BEDF-FF940712D33D.webp?v=1796839919",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/32D95D1F-528F-40AA-9DE4-3F19A7CD32BA.webp?v=1796839919"
+      ],
+      "sizes": [
+        "Small"
+      ],
       "category": "hoodie",
-      "url": "https://www.thrifted.com/products/vehicle-operations-york-pa-harley-davidson-hoodie-mens-orange-medium-140165-a",
+      "url": "https://www.thrifted.com/products/ucla-russell-athletic-hoodie-mens-grey-small-144673-a",
+      "brand": "Russell Athletic",
+      "material": "Cotton Blend",
+      "era": "1990S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 56,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16463134261635,
+      "sourceId": 16463134261635,
+      "name": "Xenia, Ohio Dealership Sleeve Graphic Harley Davidson Sweatshirt - Medium Navy Cotton Blend",
+      "price": 85,
+      "sourcePrice": 51.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/2A1AE08D-E75F-4148-B9EB-351B8204EEBA.webp?v=1796402805",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2A1AE08D-E75F-4148-B9EB-351B8204EEBA.webp?v=1796402805",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/035CB546-1518-4E98-B88B-B94C8A01B2A5.webp?v=1796402805",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C6315330-1B72-4270-91D1-C9903C96A728.webp?v=1796402805"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/xenia-ohio-dealership-sleeve-graphic-harley-davidson-sweatshirt-mens-navy-medium-140153-a",
       "brand": "Harley Davidson",
       "material": "Cotton Blend",
       "era": "2000S",
       "condition": "Good",
       "tier": "drops",
       "status": "available",
-      "score": 65,
+      "score": 55,
       "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
+      "addedAt": "2026-12-12T23:32:09.320Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16463132328323,
-      "sourceId": 16463132328323,
-      "name": "American Tradition Guess T-Shirt - Large Grey Cotton",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/BCF74C23-AD7B-4515-B48B-08F2388FADFF.webp?v=1796402640",
+      "id": 16471861494147,
+      "sourceId": 16471861494147,
+      "name": "Russell Athletic Sweatshirt - Large Burgundy Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8454E154-ED6A-4091-86E7-B649C69697FF.webp?v=1796840023",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/BCF74C23-AD7B-4515-B48B-08F2388FADFF.webp?v=1796402640",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C0D7A97D-525D-48EC-965A-3F64FA773F4A.webp?v=1796402640",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/A8B709B8-6CB4-4589-BF65-CCFECB39F833.webp?v=1796402640"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8454E154-ED6A-4091-86E7-B649C69697FF.webp?v=1796840023",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D8DAB51E-09F8-4320-BDF5-B45AF89E9F96.webp?v=1796840024",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/11B38C4A-D07A-4DF5-9B7A-4F44D0C5ADB9.webp?v=1796840023"
       ],
       "sizes": [
         "Large"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/american-tradition-guess-t-shirt-mens-grey-large-140108-a",
-      "brand": "Guess",
-      "material": "Cotton",
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/russell-athletic-sweatshirt-mens-burgundy-large-144701-a",
+      "brand": "Russell Athletic",
+      "material": "Cotton Blend",
       "era": "1990S",
-      "condition": "Good",
+      "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 59,
+      "score": 51,
       "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
+      "addedAt": "2026-12-12T23:32:09.320Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16463132688771,
-      "sourceId": 16463132688771,
-      "name": "Guess Spellout T-Shirt - Medium White Cotton",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/534286F1-B087-4FA7-83D4-C24AB216B661.webp?v=1796402670",
+      "id": 16471827939715,
+      "sourceId": 16471827939715,
+      "name": "Nike Gilet - Medium Blue Polyester",
+      "price": 87,
+      "sourcePrice": 53.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/C1A625DA-8FE3-40BC-9B04-98C8315E1A44.webp?v=1796839151",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/534286F1-B087-4FA7-83D4-C24AB216B661.webp?v=1796402670",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/DEDE2CA8-6998-4770-8C47-297696C0B4A1.webp?v=1796402670",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9CF3329A-CD63-47D7-903B-6079A2901C19.webp?v=1796402671"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C1A625DA-8FE3-40BC-9B04-98C8315E1A44.webp?v=1796839151",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0E808F97-9346-4565-95CA-49308E807C69.webp?v=1796839151",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/F3F93153-8C95-4D8A-AA38-3AEFB9E479A0.webp?v=1796839152"
       ],
       "sizes": [
         "Medium"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/guess-t-shirt-mens-white-medium-140117-a",
-      "brand": "Guess",
-      "material": "Cotton",
+      "category": "jacket",
+      "url": "https://www.thrifted.com/products/nike-gilet-mens-blue-medium-142209-a",
+      "brand": "Nike",
+      "material": "Polyester",
       "era": "2000S",
       "condition": "Good",
       "tier": "drops",
       "status": "available",
       "score": 49,
       "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
+      "addedAt": "2026-12-12T23:32:09.320Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16463141339523,
-      "sourceId": 16463141339523,
-      "name": "Wrangler Checked Jacket - Large Grey Polyester",
-      "price": 81,
-      "sourcePrice": 47.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1134E1BB-2D1A-4E72-A1CF-4F62B434080F.webp?v=1796403339",
+      "id": 16471860576643,
+      "sourceId": 16471860576643,
+      "name": "University Of California, Santa Barbara Russell Athletic College Sweatshirt - Large Green Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D31E08D9-BA7C-4F88-945E-19A44FE363E9.webp?v=1796839990",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1134E1BB-2D1A-4E72-A1CF-4F62B434080F.webp?v=1796403339",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/7506EED3-445D-4290-AA48-2BAA360D8B4E.webp?v=1796403339",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9055775E-9785-44A2-A27C-60938271A269.webp?v=1796403340"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D31E08D9-BA7C-4F88-945E-19A44FE363E9.webp?v=1796839990",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C4F095F5-459E-476C-B0CE-34504C864EEF.webp?v=1796839990",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7140C2A9-B2F4-4F45-9EFA-4946B23FFA77.webp?v=1796839990"
       ],
       "sizes": [
         "Large"
       ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/wrangler-jacket-mens-grey-large-140850-a",
-      "brand": "Wrangler",
-      "material": "Polyester",
-      "era": "2000S",
-      "condition": "Very Good",
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/university-of-california-santa-barbara-russell-athletic-sweatshirt-mens-green-large-144692-a",
+      "brand": "Russell Athletic",
+      "material": "Cotton Blend",
+      "era": "1990S",
+      "condition": "Good",
       "tier": "drops",
       "status": "available",
-      "score": 48,
+      "score": 49,
       "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
+      "addedAt": "2026-12-12T23:32:09.320Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16450940502403,
-      "sourceId": 16450940502403,
-      "name": "Chicago Bulls Nba Sweatshirt - Small Red Cotton",
-      "price": 80,
-      "sourcePrice": 46.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/29150442-4BF1-482E-81D8-6082AE04906C.webp?v=1795544696",
+      "id": 16471834820995,
+      "sourceId": 16471834820995,
+      "name": "Cincinnati Bengals Reebok Nfl Hoodie - Large Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/B4AD326E-CF9E-48DA-B759-AC8F61FFA57C.webp?v=1796839352",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/29150442-4BF1-482E-81D8-6082AE04906C.webp?v=1795544696",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/58C2033B-9893-4157-B380-49A0F43D86DF.webp?v=1795544696",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1A3A1DF6-5D34-4653-BCC9-D7346846A341.webp?v=1795544697"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/B4AD326E-CF9E-48DA-B759-AC8F61FFA57C.webp?v=1796839352",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/AE8E7D43-E8B8-4F49-BDC6-706906061EC3.webp?v=1796839352",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/766A0004-1988-4508-911B-01C5CBC93759.webp?v=1796839352"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/cincinnati-bengals-reebok-hoodie-mens-grey-large-142397-a",
+      "brand": "Reebok",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 41,
+      "views": 0,
+      "addedAt": "2026-12-12T23:32:09.320Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16471839539587,
+      "sourceId": 16471839539587,
+      "name": "Milwaukee Bucks Mitchell & Ness Nba Sweatshirt - Small Black Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8EE4131C-C002-4B1C-B86A-71488E561D94.webp?v=1796839418",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8EE4131C-C002-4B1C-B86A-71488E561D94.webp?v=1796839418",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/175ED1F7-4E92-49D0-A675-C91BB4D1BA38.webp?v=1796839418",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/4B9C0AEC-07BD-4654-B3C7-17385ABB5564.webp?v=1796839418"
       ],
       "sizes": [
         "Small"
       ],
       "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/chicago-bulls-nba-sweatshirt-mens-red-small-136984-a",
-      "brand": "NBA",
-      "material": "Cotton",
+      "url": "https://www.thrifted.com/products/milwaukee-bucks-mitchell-ness-sweatshirt-mens-black-small-142413-a",
+      "brand": "Mitchell & Ness",
+      "material": "Cotton Blend",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 43,
+      "score": 41,
       "views": 0,
-      "addedAt": "2026-12-07T23:04:24.286Z",
+      "addedAt": "2026-12-12T23:32:09.320Z",
       "soldAt": null,
       "carriedOver": false
     },
