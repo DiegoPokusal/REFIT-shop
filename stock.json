@@ -2,14 +2,6 @@
   "lastCycleAt": "2026-12-12T23:31:21.419Z",
   "removedHistory": [
     {
-      "sourceId": 16248320360835,
-      "removedAt": "2026-11-17T13:02:55.312Z"
-    },
-    {
-      "sourceId": 16066340323715,
-      "removedAt": "2026-11-17T15:03:00.487Z"
-    },
-    {
       "sourceId": 16426473390467,
       "removedAt": "2026-11-17T22:02:05.890Z"
     },
@@ -280,6 +272,10 @@
     {
       "sourceId": 16450940502403,
       "removedAt": "2026-12-12T23:32:09.319Z"
+    },
+    {
+      "sourceId": 16112425959811,
+      "removedAt": "2026-12-17T20:30:24.427Z"
     }
   ],
   "products": [
@@ -863,11 +859,11 @@
       "era": "2020S",
       "condition": "Very Good",
       "tier": "premium",
-      "status": "available",
+      "status": "unavailable",
       "score": 60,
       "views": 1,
       "addedAt": "2026-10-13T15:33:05.839Z",
-      "soldAt": null,
+      "soldAt": "2026-12-17T20:30:24.410Z",
       "carriedOver": false,
       "manualPick": true
     },
@@ -1135,35 +1131,6 @@
       "views": 5,
       "addedAt": "2026-09-13T11:21:57.671Z",
       "soldAt": "2026-09-29T21:30:05.346Z",
-      "carriedOver": false
-    },
-    {
-      "id": 16112425959811,
-      "sourceId": 16112425959811,
-      "name": "Made In USA Swingster Jacket - Large Camo Polyester",
-      "price": 146,
-      "sourcePrice": 112.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/ECD0389B-11F3-48F4-8BF4-3096636B616E.webp?v=1784648373",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/ECD0389B-11F3-48F4-8BF4-3096636B616E.webp?v=1784648373",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/51E65B67-06C5-4118-8AE1-CECD2E078601.webp?v=1784648373",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1AC2B137-3277-4E5D-B0DF-9C94CF9B2FE1.webp?v=1784648373"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/made-in-usa-swingster-jacket-mens-camo-large-111201-a",
-      "brand": "Swingster",
-      "material": "Polyester",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "premium",
-      "status": "unavailable",
-      "score": 93,
-      "views": 3,
-      "addedAt": "2026-09-13T12:01:06.082Z",
-      "soldAt": "2026-09-21T14:30:06.117Z",
       "carriedOver": false
     }
   ]
