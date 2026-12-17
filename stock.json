@@ -1,58 +1,6 @@
 {
-  "lastCycleAt": "2026-12-12T23:31:21.419Z",
+  "lastCycleAt": "2026-12-17T23:32:17.086Z",
   "removedHistory": [
-    {
-      "sourceId": 16426473390467,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16416605667715,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16425085305219,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16426647716227,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16428314984835,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16425088909699,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16347751612803,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16425083437443,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16373459943811,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16416611860867,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16416612647299,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16425080258947,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
-    {
-      "sourceId": 16416612254083,
-      "removedAt": "2026-11-17T22:02:05.890Z"
-    },
     {
       "sourceId": 16434542739843,
       "removedAt": "2026-11-22T22:34:09.668Z"
@@ -276,6 +224,54 @@
     {
       "sourceId": 16112425959811,
       "removedAt": "2026-12-17T20:30:24.427Z"
+    },
+    {
+      "sourceId": 16471803527555,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471817388419,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471771873667,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471827841411,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471808278915,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471858053507,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16463134261635,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471861494147,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471827939715,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471860576643,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471834820995,
+      "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16471839539587,
+      "removedAt": "2026-12-17T23:33:10.819Z"
     }
   ],
   "products": [
@@ -400,109 +396,341 @@
       "manualPick": true
     },
     {
-      "id": 16471803527555,
-      "sourceId": 16471803527555,
-      "name": "Made In USA, Dale Earnhardt Sports Image T-Shirt - Medium White Cotton",
-      "price": 82,
-      "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/9162D85D-4DD7-4139-8EDF-E610A54389DA.webp?v=1796838209",
+      "id": 16479996346755,
+      "sourceId": 16479996346755,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Large Burgundy Cotton",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D4A3C9DE-1A8F-4A4C-9FA9-42405D8A0624.webp?v=1797265292",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9162D85D-4DD7-4139-8EDF-E610A54389DA.webp?v=1796838209",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/18E2789C-35E0-4540-BC91-FC060F620C48.webp?v=1796838209",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5662FAFB-C99F-435A-A4FA-A12BFC146AC1.webp?v=1796838209"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D4A3C9DE-1A8F-4A4C-9FA9-42405D8A0624.webp?v=1797265292",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E64E5F10-D97C-4C1D-B288-36E4E0467F89.webp?v=1797265292",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E60CF0EA-1CBB-4084-8819-CBEF1B4FC2B1.webp?v=1797265293"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-burgundy-large-141253-a",
+      "brand": "Carhartt",
+      "material": "Cotton",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 84,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16479995003267,
+      "sourceId": 16479995003267,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Medium Blue Cotton",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/373FF129-B8A5-4E5D-9E96-76EEAEC6C70B.webp?v=1797265171",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/373FF129-B8A5-4E5D-9E96-76EEAEC6C70B.webp?v=1797265171",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/3373089F-642B-4229-A507-0D902D2C8B83.webp?v=1797265171",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1B25A2C7-4D9C-4FEA-9383-A2DB2C83FEAB.webp?v=1797265171"
       ],
       "sizes": [
         "Medium"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/made-in-usa-dale-earnhardt-sports-image-t-shirt-mens-white-medium-141019-a",
-      "brand": "Sports Image",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-blue-medium-141223-a",
+      "brand": "Carhartt",
       "material": "Cotton",
-      "era": "1990S",
+      "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 79,
+      "score": 84,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471817388419,
-      "sourceId": 16471817388419,
-      "name": "Made In USA, Packers, Brett Favre League Leader Nfl T-Shirt - Large Green Cotton",
-      "price": 82,
-      "sourcePrice": 48.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/6536867F-7F34-4A78-8D01-4DA777423796.webp?v=1796838730",
+      "id": 16479981732227,
+      "sourceId": 16479981732227,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Small Black Cotton",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/228B2AFE-75D3-4A55-B91F-E3F83A459A1B.webp?v=1797264239",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/6536867F-7F34-4A78-8D01-4DA777423796.webp?v=1796838730",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/98804F40-2E25-4FE4-BC42-0D3225C7A0F3.webp?v=1796838730",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0644361D-2127-494A-A291-F383EBFFA544.webp?v=1796838731"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/228B2AFE-75D3-4A55-B91F-E3F83A459A1B.webp?v=1797264239",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/BB9A8210-9D5E-461C-B696-8D0804BEB97A.webp?v=1797264239",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D4AB6BF2-921D-4D1C-A4CA-E80467C27CDE.webp?v=1797264239"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-black-small-141210-a",
+      "brand": "Carhartt",
+      "material": "Cotton",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 84,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474960757123,
+      "sourceId": 16474960757123,
+      "name": "Made In USA L.O.G.G Sweatshirt - Large Red Cotton",
+      "price": 85,
+      "sourcePrice": 51.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/9A8A536C-D920-40F3-8B7B-8A1A0AEE0089.webp?v=1796995503",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9A8A536C-D920-40F3-8B7B-8A1A0AEE0089.webp?v=1796995503",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/B9756F25-8DA8-4C96-A9DC-C0E38A8ACE94.webp?v=1796995503",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1824EFA3-DE13-4745-87E5-EB3C7D8AC588.webp?v=1796995503"
       ],
       "sizes": [
         "Large"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/made-in-usa-packers-brett-favre-league-leader-t-shirt-mens-green-large-142094-a",
-      "brand": "League Leader",
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/made-in-usa-l-o-g-g-sweatshirt-mens-red-large-140903-a",
+      "brand": "L.O.G.G",
       "material": "Cotton",
       "era": "1990S",
       "condition": "Good",
       "tier": "drops",
       "status": "available",
-      "score": 72,
+      "score": 73,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471771873667,
-      "sourceId": 16471771873667,
-      "name": "Savannah, Georgia Harley Davidson Tie-Dye T-Shirt - Large Navy Cotton",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/4EFA315E-8A64-441D-8C35-2E8F2BF868DD.webp?v=1796837207",
+      "id": 16474802160003,
+      "sourceId": 16474802160003,
+      "name": "The North Face Spellout Hoodie - Medium Red Cotton Blend",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/98B7D784-77F0-43B7-837D-559C3A545EAD.webp?v=1796991203",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/4EFA315E-8A64-441D-8C35-2E8F2BF868DD.webp?v=1796837207",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/7D49E7BD-4863-4CC6-B194-C3D08E47FEE7.webp?v=1796837207",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/70434981-6488-4186-A6F3-789459911B4F.webp?v=1796837207"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/98B7D784-77F0-43B7-837D-559C3A545EAD.webp?v=1796991203",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8E3A1001-D88A-4A86-AEC4-A34BE22C8142.webp?v=1796991203",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7435AFA4-6BFA-4EB4-9E4C-F7ABB7C4FA8F.webp?v=1796991203"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/the-north-face-hoodie-mens-red-medium-143017-a",
+      "brand": "The North Face",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 72,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474801078659,
+      "sourceId": 16474801078659,
+      "name": "Tommy Hilfiger Spellout Hoodie - Medium Red Cotton Blend",
+      "price": 76,
+      "sourcePrice": 42.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1C30795A-70F5-4A28-A823-1F0A612CBFF0.webp?v=1796991135",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1C30795A-70F5-4A28-A823-1F0A612CBFF0.webp?v=1796991135",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/65AC0518-CEF8-4C0A-AE74-CAE24EC9E765.webp?v=1796991135",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/99419C5C-A2E5-4F1C-8A18-B53F6826092F.webp?v=1796991136"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/tommy-hilfiger-hoodie-mens-red-medium-142992-a",
+      "brand": "Tommy Hilfiger",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 68,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474885456259,
+      "sourceId": 16474885456259,
+      "name": "Levis Spellout Sweatshirt - Small Black Cotton Blend",
+      "price": 74,
+      "sourcePrice": 40.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/461AAF4E-489E-4A62-9693-75A72E755E1B.webp?v=1796994069",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/461AAF4E-489E-4A62-9693-75A72E755E1B.webp?v=1796994069",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0BDB73DA-85B9-4BCC-B25D-E441301E66A0.webp?v=1796994069",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/3068457A-D9CD-440B-9132-63AC38FF25AC.webp?v=1796994070"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/levis-sweatshirt-mens-black-small-142363-a",
+      "brand": "Levis",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 67,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474801701251,
+      "sourceId": 16474801701251,
+      "name": "Levis Spellout Hoodie - Large Blue Cotton Blend",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/CF468F9E-DAF9-413D-9BA5-1E5B32FFA9FE.webp?v=1796991189",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/CF468F9E-DAF9-413D-9BA5-1E5B32FFA9FE.webp?v=1796991189",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9A05927D-8B6F-40E0-8443-1A4B444D5C60.webp?v=1796991189",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/98E73A6F-1320-418D-80F4-FE3D544CC132.webp?v=1796991190"
       ],
       "sizes": [
         "Large"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/savannah-georgia-harley-davidson-t-shirt-mens-navy-large-141512-a",
-      "brand": "Harley Davidson",
-      "material": "Cotton",
-      "era": "1990S",
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/levis-hoodie-mens-blue-large-143014-a",
+      "brand": "Levis",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 65,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474801635715,
+      "sourceId": 16474801635715,
+      "name": "Levis Spellout Hoodie - Large Green Cotton Blend",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D5FB7913-1AD2-4E5F-94F0-85774D61CF44.webp?v=1796991182",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D5FB7913-1AD2-4E5F-94F0-85774D61CF44.webp?v=1796991182",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/4A4168D5-426C-4C4E-99EC-710FEF27E729.webp?v=1796991182",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/F274DE4C-EB53-494B-9228-B75BBEAE1B6D.webp?v=1796991182"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/levis-hoodie-mens-green-large-143011-a",
+      "brand": "Levis",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 65,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16475370914179,
+      "sourceId": 16475370914179,
+      "name": "Tommy Hilfiger Gilet - Large Navy Polyester",
+      "price": 76,
+      "sourcePrice": 42.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/A0E90393-2737-46DE-90FB-59E92CB43088.webp?v=1797005770",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/A0E90393-2737-46DE-90FB-59E92CB43088.webp?v=1797005770",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E2CB1DFB-43B8-42A6-BA71-E6E26F07DE52.webp?v=1797005770",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/81A30EF0-3E79-4633-8796-321FFF4103CB.webp?v=1797005770"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "jacket",
+      "url": "https://www.thrifted.com/products/tommy-hilfiger-gilet-mens-navy-large-142464-a",
+      "brand": "Tommy Hilfiger",
+      "material": "Polyester",
+      "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
       "score": 63,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471827841411,
-      "sourceId": 16471827841411,
-      "name": "Nike T-Shirt - Large Red Cotton",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/4745C564-38F1-422F-B376-FA80EB2B31FD.webp?v=1796839147",
+      "id": 16474886177155,
+      "sourceId": 16474886177155,
+      "name": "Tommy Hilfiger Spellout Sweatshirt - Medium Green Cotton Blend",
+      "price": 76,
+      "sourcePrice": 42.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/05DFBE19-BFDF-4766-B036-31DBB4EC02F4.webp?v=1796994084",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/4745C564-38F1-422F-B376-FA80EB2B31FD.webp?v=1796839147",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F6B3962F-D1B5-4000-883C-EA0849A9AF30.webp?v=1796839148",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/A7E5CA2B-E4A1-441A-8BC5-276006680E08.webp?v=1796839148"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/05DFBE19-BFDF-4766-B036-31DBB4EC02F4.webp?v=1796994084",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/70798ADC-5717-46AA-B863-51E536893726.webp?v=1796994085",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7AE720B9-494A-4B92-82B2-C3FCE6F48BA8.webp?v=1796994085"
       ],
       "sizes": [
-        "Large"
+        "Medium"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/tommy-hilfiger-sweatshirt-mens-green-medium-142367-a",
+      "brand": "Tommy Hilfiger",
+      "material": "Cotton Blend",
+      "era": "2010S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 63,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16480038420867,
+      "sourceId": 16480038420867,
+      "name": "Nike T-Shirt - Small Black Cotton",
+      "price": 76,
+      "sourcePrice": 42.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1B3CC03C-BDD4-4985-BB2E-1B036FE0C427.webp?v=1797267741",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1B3CC03C-BDD4-4985-BB2E-1B036FE0C427.webp?v=1797267741",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8455D629-4AAB-4A90-B21E-A0C4AB7EF9D4.webp?v=1797267741",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/FC5EFDB5-D7E5-4CBA-8BDA-4C5BB83152EA.webp?v=1797267741"
+      ],
+      "sizes": [
+        "Small"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/nike-t-shirt-mens-red-large-142207-a",
+      "url": "https://www.thrifted.com/products/nike-t-shirt-mens-black-small-144613-a",
       "brand": "Nike",
       "material": "Cotton",
       "era": "1990S",
@@ -511,239 +739,123 @@
       "status": "available",
       "score": 61,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471808278915,
-      "sourceId": 16471808278915,
-      "name": "Nike Nfl T-Shirt - Medium Grey Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/9E76B85C-DC0B-410B-9EF2-8CC69B5BC30B.webp?v=1796838413",
+      "id": 16474812580227,
+      "sourceId": 16474812580227,
+      "name": "Beefy-T Hanes Graphic T-Shirt - Large Black Cotton",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/78289690-1803-4831-9599-0A2771716E9C.webp?v=1796992207",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9E76B85C-DC0B-410B-9EF2-8CC69B5BC30B.webp?v=1796838413",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/828246B6-A28F-4BC7-A0DF-0231112AE94F.webp?v=1796838413",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C17BB6FF-F7C3-4107-B12C-2CF2366B7879.webp?v=1796838413"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/78289690-1803-4831-9599-0A2771716E9C.webp?v=1796992207",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5E6AD713-8107-4A49-8928-1F6D4AFA6F17.webp?v=1796992207",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5280B7CA-0C76-4A14-8668-ECB2148E8B88.webp?v=1796992207"
       ],
       "sizes": [
-        "Medium"
+        "Large"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/nike-t-shirt-mens-grey-medium-141137-a",
-      "brand": "Nike",
-      "material": "Cotton Blend",
+      "url": "https://www.thrifted.com/products/beefy-t-hanes-t-shirt-mens-black-large-143150-a",
+      "brand": "Hanes",
+      "material": "Cotton",
       "era": "1990S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 61,
+      "score": 59,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471858053507,
-      "sourceId": 16471858053507,
-      "name": "Ucla Russell Athletic College Hoodie - Small Grey Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/E812B569-18B4-405F-A66A-AF2EA3590B6B.webp?v=1796839919",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E812B569-18B4-405F-A66A-AF2EA3590B6B.webp?v=1796839919",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/2C4205BD-C9AF-4D26-BEDF-FF940712D33D.webp?v=1796839919",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/32D95D1F-528F-40AA-9DE4-3F19A7CD32BA.webp?v=1796839919"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/ucla-russell-athletic-hoodie-mens-grey-small-144673-a",
-      "brand": "Russell Athletic",
-      "material": "Cotton Blend",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 56,
-      "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16463134261635,
-      "sourceId": 16463134261635,
-      "name": "Xenia, Ohio Dealership Sleeve Graphic Harley Davidson Sweatshirt - Medium Navy Cotton Blend",
+      "id": 16474966950275,
+      "sourceId": 16474966950275,
+      "name": "Disney Cartoon Sweatshirt - Large Cream Cotton Blend",
       "price": 85,
       "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/2A1AE08D-E75F-4148-B9EB-351B8204EEBA.webp?v=1796402805",
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/AB91BD0F-E4B5-4DBA-91B9-959DF4D717AE.webp?v=1796995584",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/2A1AE08D-E75F-4148-B9EB-351B8204EEBA.webp?v=1796402805",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/035CB546-1518-4E98-B88B-B94C8A01B2A5.webp?v=1796402805",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C6315330-1B72-4270-91D1-C9903C96A728.webp?v=1796402805"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/AB91BD0F-E4B5-4DBA-91B9-959DF4D717AE.webp?v=1796995584",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/FE7FD8A1-36DA-4C4A-8631-39F9C67C8524.webp?v=1796995584",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5274E201-5974-41F3-9C9B-94A71B527DB3.webp?v=1796995584"
       ],
       "sizes": [
-        "Medium"
+        "Large"
       ],
       "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/xenia-ohio-dealership-sleeve-graphic-harley-davidson-sweatshirt-mens-navy-medium-140153-a",
-      "brand": "Harley Davidson",
+      "url": "https://www.thrifted.com/products/disney-sweatshirt-mens-cream-large-140934-a",
+      "brand": "Disney",
       "material": "Cotton Blend",
-      "era": "2000S",
+      "era": "1980S",
       "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 58,
+      "views": 0,
+      "addedAt": "2026-12-17T23:33:10.819Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474781352323,
+      "sourceId": 16474781352323,
+      "name": "Interchange Columbia Jacket - Large Blue Nylon",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8BC9EB84-288D-4905-B6A3-D468D4794613.webp?v=1796989274",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8BC9EB84-288D-4905-B6A3-D468D4794613.webp?v=1796989274",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/08679CDD-9C1D-44E5-A8E8-73B085BCDC06.webp?v=1796989274",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/12439581-CBDB-4868-A635-2A1AAC834949.webp?v=1796989274"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "jacket",
+      "url": "https://www.thrifted.com/products/interchange-columbia-jacket-mens-blue-large-142477-a",
+      "brand": "Columbia",
+      "material": "Nylon",
+      "era": "2000S",
+      "condition": "Very Good",
       "tier": "drops",
       "status": "available",
       "score": 55,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471861494147,
-      "sourceId": 16471861494147,
-      "name": "Russell Athletic Sweatshirt - Large Burgundy Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8454E154-ED6A-4091-86E7-B649C69697FF.webp?v=1796840023",
+      "id": 16471858676099,
+      "sourceId": 16471858676099,
+      "name": "Missouri Russell Athletic College Sweatshirt - Large Black Cotton Blend",
+      "price": 76,
+      "sourcePrice": 42.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/5E059AD2-8BE6-4FC7-88E0-A17C28C278EE.webp?v=1796839934",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8454E154-ED6A-4091-86E7-B649C69697FF.webp?v=1796840023",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/D8DAB51E-09F8-4320-BDF5-B45AF89E9F96.webp?v=1796840024",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/11B38C4A-D07A-4DF5-9B7A-4F44D0C5ADB9.webp?v=1796840023"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5E059AD2-8BE6-4FC7-88E0-A17C28C278EE.webp?v=1796839934",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2466BFA4-CBD1-468A-8400-7D6BE9158D3F.webp?v=1796839934",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/296C0389-03BA-4E68-909A-1B2B15018C43.webp?v=1796839934"
       ],
       "sizes": [
         "Large"
       ],
       "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/russell-athletic-sweatshirt-mens-burgundy-large-144701-a",
-      "brand": "Russell Athletic",
-      "material": "Cotton Blend",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 51,
-      "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16471827939715,
-      "sourceId": 16471827939715,
-      "name": "Nike Gilet - Medium Blue Polyester",
-      "price": 87,
-      "sourcePrice": 53.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/C1A625DA-8FE3-40BC-9B04-98C8315E1A44.webp?v=1796839151",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C1A625DA-8FE3-40BC-9B04-98C8315E1A44.webp?v=1796839151",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0E808F97-9346-4565-95CA-49308E807C69.webp?v=1796839151",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F3F93153-8C95-4D8A-AA38-3AEFB9E479A0.webp?v=1796839152"
-      ],
-      "sizes": [
-        "Medium"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/nike-gilet-mens-blue-medium-142209-a",
-      "brand": "Nike",
-      "material": "Polyester",
-      "era": "2000S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 49,
-      "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16471860576643,
-      "sourceId": 16471860576643,
-      "name": "University Of California, Santa Barbara Russell Athletic College Sweatshirt - Large Green Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D31E08D9-BA7C-4F88-945E-19A44FE363E9.webp?v=1796839990",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/D31E08D9-BA7C-4F88-945E-19A44FE363E9.webp?v=1796839990",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/C4F095F5-459E-476C-B0CE-34504C864EEF.webp?v=1796839990",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/7140C2A9-B2F4-4F45-9EFA-4946B23FFA77.webp?v=1796839990"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/university-of-california-santa-barbara-russell-athletic-sweatshirt-mens-green-large-144692-a",
+      "url": "https://www.thrifted.com/products/missouri-russell-athletic-sweatshirt-mens-black-large-144677-a",
       "brand": "Russell Athletic",
       "material": "Cotton Blend",
       "era": "1990S",
       "condition": "Good",
       "tier": "drops",
       "status": "available",
-      "score": 49,
+      "score": 54,
       "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16471834820995,
-      "sourceId": 16471834820995,
-      "name": "Cincinnati Bengals Reebok Nfl Hoodie - Large Grey Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/B4AD326E-CF9E-48DA-B759-AC8F61FFA57C.webp?v=1796839352",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/B4AD326E-CF9E-48DA-B759-AC8F61FFA57C.webp?v=1796839352",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/AE8E7D43-E8B8-4F49-BDC6-706906061EC3.webp?v=1796839352",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/766A0004-1988-4508-911B-01C5CBC93759.webp?v=1796839352"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/cincinnati-bengals-reebok-hoodie-mens-grey-large-142397-a",
-      "brand": "Reebok",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 41,
-      "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16471839539587,
-      "sourceId": 16471839539587,
-      "name": "Milwaukee Bucks Mitchell & Ness Nba Sweatshirt - Small Black Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8EE4131C-C002-4B1C-B86A-71488E561D94.webp?v=1796839418",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8EE4131C-C002-4B1C-B86A-71488E561D94.webp?v=1796839418",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/175ED1F7-4E92-49D0-A675-C91BB4D1BA38.webp?v=1796839418",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/4B9C0AEC-07BD-4654-B3C7-17385ABB5564.webp?v=1796839418"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/milwaukee-bucks-mitchell-ness-sweatshirt-mens-black-small-142413-a",
-      "brand": "Mitchell & Ness",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 41,
-      "views": 0,
-      "addedAt": "2026-12-12T23:32:09.320Z",
+      "addedAt": "2026-12-17T23:33:10.819Z",
       "soldAt": null,
       "carriedOver": false
     },
