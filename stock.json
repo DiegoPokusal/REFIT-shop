@@ -1,62 +1,6 @@
 {
-  "lastCycleAt": "2026-12-17T23:32:17.086Z",
+  "lastCycleAt": "2026-12-22T23:32:46.814Z",
   "removedHistory": [
-    {
-      "sourceId": 16434542739843,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16433351328131,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16373579645315,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16425083306371,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16425082814851,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16434519507331,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16433358373251,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16436183269763,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16427906400643,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16373359149443,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16373358002563,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16433361584515,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16433355981187,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
-    {
-      "sourceId": 16434525045123,
-      "removedAt": "2026-11-22T22:34:09.668Z"
-    },
     {
       "sourceId": 16376819548547,
       "removedAt": "2026-11-24T10:04:32.637Z"
@@ -272,6 +216,70 @@
     {
       "sourceId": 16471839539587,
       "removedAt": "2026-12-17T23:33:10.819Z"
+    },
+    {
+      "sourceId": 16479996346755,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16479995003267,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16479981732227,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474960757123,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474802160003,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474801078659,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474885456259,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474801701251,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474801635715,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16475370914179,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474886177155,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16480038420867,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474812580227,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474966950275,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474781352323,
+      "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16471858676099,
+      "removedAt": "2026-12-22T23:33:35.737Z"
     }
   ],
   "products": [
@@ -396,167 +404,254 @@
       "manualPick": true
     },
     {
-      "id": 16479996346755,
-      "sourceId": 16479996346755,
-      "name": "Carhartt Spellout Long Sleeve T-Shirt - Large Burgundy Cotton",
-      "price": 83,
-      "sourcePrice": 49.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D4A3C9DE-1A8F-4A4C-9FA9-42405D8A0624.webp?v=1797265292",
+      "id": 16488146928003,
+      "sourceId": 16488146928003,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Large Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/7C25D274-4594-4BA1-A518-64722EAAA10C.webp?v=1797585607",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/D4A3C9DE-1A8F-4A4C-9FA9-42405D8A0624.webp?v=1797265292",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E64E5F10-D97C-4C1D-B288-36E4E0467F89.webp?v=1797265292",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E60CF0EA-1CBB-4084-8819-CBEF1B4FC2B1.webp?v=1797265293"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7C25D274-4594-4BA1-A518-64722EAAA10C.webp?v=1797585607",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E473CAB4-1035-4EA6-B309-645BC48A308D.webp?v=1797585607",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/BC9201AD-6410-4471-AC33-CDC9984D03DA.webp?v=1797585607"
       ],
       "sizes": [
         "Large"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-burgundy-large-141253-a",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-grey-large-146972-a",
       "brand": "Carhartt",
-      "material": "Cotton",
+      "material": "Cotton Blend",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 84,
+      "score": 81,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.737Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16479995003267,
-      "sourceId": 16479995003267,
-      "name": "Carhartt Spellout Long Sleeve T-Shirt - Medium Blue Cotton",
-      "price": 83,
-      "sourcePrice": 49.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/373FF129-B8A5-4E5D-9E96-76EEAEC6C70B.webp?v=1797265171",
+      "id": 16488143061379,
+      "sourceId": 16488143061379,
+      "name": "Carhartt Spellout Long Sleeve T-Shirt - Medium Grey Cotton",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/BB4183CC-A742-41B9-8D85-C59B86FEF800.webp?v=1797585469",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/373FF129-B8A5-4E5D-9E96-76EEAEC6C70B.webp?v=1797265171",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/3373089F-642B-4229-A507-0D902D2C8B83.webp?v=1797265171",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1B25A2C7-4D9C-4FEA-9383-A2DB2C83FEAB.webp?v=1797265171"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/BB4183CC-A742-41B9-8D85-C59B86FEF800.webp?v=1797585469",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5C88B201-22E5-48DC-AECD-9B17D5FEA96D.webp?v=1797585469",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/F94E6384-5EDC-4752-8BED-DA85879DD3FA.webp?v=1797585469"
       ],
       "sizes": [
         "Medium"
       ],
       "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-blue-medium-141223-a",
+      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-grey-medium-146929-a",
       "brand": "Carhartt",
       "material": "Cotton",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 84,
+      "score": 81,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.737Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16479981732227,
-      "sourceId": 16479981732227,
-      "name": "Carhartt Spellout Long Sleeve T-Shirt - Small Black Cotton",
-      "price": 83,
-      "sourcePrice": 49.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/228B2AFE-75D3-4A55-B91F-E3F83A459A1B.webp?v=1797264239",
+      "id": 16480035176835,
+      "sourceId": 16480035176835,
+      "name": "M (8-10) Carhartt Spellout Long Sleeve T-Shirt - Medium Black Cotton",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D3F18F8B-313A-460A-A45C-E497D6D5E935.webp?v=1797267488",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/228B2AFE-75D3-4A55-B91F-E3F83A459A1B.webp?v=1797264239",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/BB9A8210-9D5E-461C-B696-8D0804BEB97A.webp?v=1797264239",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/D4AB6BF2-921D-4D1C-A4CA-E80467C27CDE.webp?v=1797264239"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D3F18F8B-313A-460A-A45C-E497D6D5E935.webp?v=1797267488",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2511AE78-6DD1-40C3-A0AE-A3E93C22615F.webp?v=1797267488",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2F3A45C5-C3DB-49BE-83A9-82C40430F70A.webp?v=1797267488"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/m-8-10-carhartt-long-sleeve-t-shirt-womens-black-medium-144258-a",
+      "brand": "Carhartt",
+      "material": "Cotton",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 81,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16483735699843,
+      "sourceId": 16483735699843,
+      "name": "Patagonia Long Sleeve T-Shirt - Large Grey Knitted",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/C9E39F9C-6B6C-4E53-8BC2-BD0019201A95.webp?v=1797436139",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C9E39F9C-6B6C-4E53-8BC2-BD0019201A95.webp?v=1797436139",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/DC526530-E8B5-46FE-957C-FC6293E584D6.webp?v=1797436139",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1482BF12-5093-43A4-AAC5-7C9E5489AE90.webp?v=1797436139"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/patagonia-long-sleeve-t-shirt-mens-grey-large-144748-a",
+      "brand": "Patagonia",
+      "material": "Knitted",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 70,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16483734159747,
+      "sourceId": 16483734159747,
+      "name": "Capilene Patagonia Long Sleeve T-Shirt - Medium Grey Polyester",
+      "price": 86,
+      "sourcePrice": 52.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/20E6BCC7-02F8-4530-878A-E9B77A69CA20.webp?v=1797436085",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/20E6BCC7-02F8-4530-878A-E9B77A69CA20.webp?v=1797436085",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/18702EE5-0072-455A-8A48-9A8DE45B0842.webp?v=1797436085",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/9C37DD91-7FBD-43D8-BC08-6F5D45F32C11.webp?v=1797436085"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "tee",
+      "url": "https://www.thrifted.com/products/capilene-patagonia-long-sleeve-t-shirt-mens-grey-medium-144730-a",
+      "brand": "Patagonia",
+      "material": "Polyester",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 70,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16483742876035,
+      "sourceId": 16483742876035,
+      "name": "The North Face Spellout Hoodie - Small Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/CDBD8D16-3986-44B8-AA13-624B34A45410.webp?v=1797436512",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/CDBD8D16-3986-44B8-AA13-624B34A45410.webp?v=1797436512",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5144EBDC-C157-4DDB-BAB8-9A920163AF48.webp?v=1797436512",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8E49689B-74A6-47DF-8521-080A5023F918.webp?v=1797436513"
       ],
       "sizes": [
         "Small"
       ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/carhartt-long-sleeve-t-shirt-mens-black-small-141210-a",
-      "brand": "Carhartt",
-      "material": "Cotton",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 84,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474960757123,
-      "sourceId": 16474960757123,
-      "name": "Made In USA L.O.G.G Sweatshirt - Large Red Cotton",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/9A8A536C-D920-40F3-8B7B-8A1A0AEE0089.webp?v=1796995503",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9A8A536C-D920-40F3-8B7B-8A1A0AEE0089.webp?v=1796995503",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/B9756F25-8DA8-4C96-A9DC-C0E38A8ACE94.webp?v=1796995503",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1824EFA3-DE13-4745-87E5-EB3C7D8AC588.webp?v=1796995503"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/made-in-usa-l-o-g-g-sweatshirt-mens-red-large-140903-a",
-      "brand": "L.O.G.G",
-      "material": "Cotton",
-      "era": "1990S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 73,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474802160003,
-      "sourceId": 16474802160003,
-      "name": "The North Face Spellout Hoodie - Medium Red Cotton Blend",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/98B7D784-77F0-43B7-837D-559C3A545EAD.webp?v=1796991203",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/98B7D784-77F0-43B7-837D-559C3A545EAD.webp?v=1796991203",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8E3A1001-D88A-4A86-AEC4-A34BE22C8142.webp?v=1796991203",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/7435AFA4-6BFA-4EB4-9E4C-F7ABB7C4FA8F.webp?v=1796991203"
-      ],
-      "sizes": [
-        "Medium"
-      ],
       "category": "hoodie",
-      "url": "https://www.thrifted.com/products/the-north-face-hoodie-mens-red-medium-143017-a",
+      "url": "https://www.thrifted.com/products/the-north-face-hoodie-mens-grey-small-145021-a",
       "brand": "The North Face",
       "material": "Cotton Blend",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 72,
+      "score": 68,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.738Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16474801078659,
-      "sourceId": 16474801078659,
-      "name": "Tommy Hilfiger Spellout Hoodie - Medium Red Cotton Blend",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1C30795A-70F5-4A28-A823-1F0A612CBFF0.webp?v=1796991135",
+      "id": 16483742581123,
+      "sourceId": 16483742581123,
+      "name": "Levis Spellout Hoodie - Large Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/00F7BFAB-B3C5-4C09-B230-06E2271B7B42.webp?v=1797436496",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1C30795A-70F5-4A28-A823-1F0A612CBFF0.webp?v=1796991135",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/65AC0518-CEF8-4C0A-AE74-CAE24EC9E765.webp?v=1796991135",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/99419C5C-A2E5-4F1C-8A18-B53F6826092F.webp?v=1796991136"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/00F7BFAB-B3C5-4C09-B230-06E2271B7B42.webp?v=1797436496",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1CBB0A50-D9AA-4F29-B52D-F3E9B91FED36.webp?v=1797436496",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/978DE66E-96EC-4AC8-9F45-358E4596EB4C.webp?v=1797436496"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/levis-hoodie-mens-grey-large-145016-a",
+      "brand": "Levis",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 68,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16483742384515,
+      "sourceId": 16483742384515,
+      "name": "Levis Spellout Hoodie - Medium Blue Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/52F31663-9A31-44A5-978A-2B508CF9FBA0.webp?v=1797436483",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/52F31663-9A31-44A5-978A-2B508CF9FBA0.webp?v=1797436483",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/F05D34D1-3EF9-464B-9A6B-B111903EBE86.webp?v=1797436483",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/3BF5090C-72CA-46C4-8BE3-98BB00D176BA.webp?v=1797436484"
       ],
       "sizes": [
         "Medium"
       ],
       "category": "hoodie",
-      "url": "https://www.thrifted.com/products/tommy-hilfiger-hoodie-mens-red-medium-142992-a",
+      "url": "https://www.thrifted.com/products/levis-hoodie-mens-blue-medium-145012-a",
+      "brand": "Levis",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 68,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16489068331395,
+      "sourceId": 16489068331395,
+      "name": "Tommy Hilfiger Spellout Sweatshirt - Large Navy Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/C69A8567-5B91-4DEB-94F7-B5802B411B62.webp?v=1797611961",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/C69A8567-5B91-4DEB-94F7-B5802B411B62.webp?v=1797611961",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2E65A3A4-8EE6-4074-A2E7-3CB4A9AF5942.webp?v=1797611961",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/5BE6789F-95E3-4EC0-8329-F9F44A2F1E8D.webp?v=1797611961"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/tommy-hilfiger-sweatshirt-mens-navy-large-147307-a",
       "brand": "Tommy Hilfiger",
       "material": "Cotton Blend",
       "era": "2000S",
@@ -565,297 +660,210 @@
       "status": "available",
       "score": 68,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.738Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16474885456259,
-      "sourceId": 16474885456259,
-      "name": "Levis Spellout Sweatshirt - Small Black Cotton Blend",
-      "price": 74,
-      "sourcePrice": 40.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/461AAF4E-489E-4A62-9693-75A72E755E1B.webp?v=1796994069",
+      "id": 16488264663427,
+      "sourceId": 16488264663427,
+      "name": "The North Face Fleece Jacket - Large Black Polyester",
+      "price": 83,
+      "sourcePrice": 49.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/71621E38-0893-4F39-8242-97398DBA286E.webp?v=1797588280",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/461AAF4E-489E-4A62-9693-75A72E755E1B.webp?v=1796994069",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/0BDB73DA-85B9-4BCC-B25D-E441301E66A0.webp?v=1796994069",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/3068457A-D9CD-440B-9132-63AC38FF25AC.webp?v=1796994070"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/levis-sweatshirt-mens-black-small-142363-a",
-      "brand": "Levis",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 67,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474801701251,
-      "sourceId": 16474801701251,
-      "name": "Levis Spellout Hoodie - Large Blue Cotton Blend",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/CF468F9E-DAF9-413D-9BA5-1E5B32FFA9FE.webp?v=1796991189",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/CF468F9E-DAF9-413D-9BA5-1E5B32FFA9FE.webp?v=1796991189",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/9A05927D-8B6F-40E0-8443-1A4B444D5C60.webp?v=1796991189",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/98E73A6F-1320-418D-80F4-FE3D544CC132.webp?v=1796991190"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/levis-hoodie-mens-blue-large-143014-a",
-      "brand": "Levis",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 65,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474801635715,
-      "sourceId": 16474801635715,
-      "name": "Levis Spellout Hoodie - Large Green Cotton Blend",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/D5FB7913-1AD2-4E5F-94F0-85774D61CF44.webp?v=1796991182",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/D5FB7913-1AD2-4E5F-94F0-85774D61CF44.webp?v=1796991182",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/4A4168D5-426C-4C4E-99EC-710FEF27E729.webp?v=1796991182",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F274DE4C-EB53-494B-9228-B75BBEAE1B6D.webp?v=1796991182"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "hoodie",
-      "url": "https://www.thrifted.com/products/levis-hoodie-mens-green-large-143011-a",
-      "brand": "Levis",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 65,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16475370914179,
-      "sourceId": 16475370914179,
-      "name": "Tommy Hilfiger Gilet - Large Navy Polyester",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/A0E90393-2737-46DE-90FB-59E92CB43088.webp?v=1797005770",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/A0E90393-2737-46DE-90FB-59E92CB43088.webp?v=1797005770",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E2CB1DFB-43B8-42A6-BA71-E6E26F07DE52.webp?v=1797005770",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/81A30EF0-3E79-4633-8796-321FFF4103CB.webp?v=1797005770"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/71621E38-0893-4F39-8242-97398DBA286E.webp?v=1797588280",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/1AE72354-5816-448D-9AF9-94ADEFC5F5BB.webp?v=1797588280",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/11E1FC2A-2B0D-4962-A73D-71D9DDE5D235.webp?v=1797588280"
       ],
       "sizes": [
         "Large"
       ],
       "category": "jacket",
-      "url": "https://www.thrifted.com/products/tommy-hilfiger-gilet-mens-navy-large-142464-a",
-      "brand": "Tommy Hilfiger",
+      "url": "https://www.thrifted.com/products/the-north-face-fleece-jacket-mens-black-large-146200-a",
+      "brand": "The North Face",
       "material": "Polyester",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 63,
+      "score": 66,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.738Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16474886177155,
-      "sourceId": 16474886177155,
-      "name": "Tommy Hilfiger Spellout Sweatshirt - Medium Green Cotton Blend",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/05DFBE19-BFDF-4766-B036-31DBB4EC02F4.webp?v=1796994084",
+      "id": 16483792126339,
+      "sourceId": 16483792126339,
+      "name": "Dickies Jacket - Large Grey Polyester Blend",
+      "price": 81,
+      "sourcePrice": 47.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/B1EA57E3-5DA6-4825-9CEC-905C81F9728F.webp?v=1797437765",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/05DFBE19-BFDF-4766-B036-31DBB4EC02F4.webp?v=1796994084",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/70798ADC-5717-46AA-B863-51E536893726.webp?v=1796994085",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/7AE720B9-494A-4B92-82B2-C3FCE6F48BA8.webp?v=1796994085"
-      ],
-      "sizes": [
-        "Medium"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/tommy-hilfiger-sweatshirt-mens-green-medium-142367-a",
-      "brand": "Tommy Hilfiger",
-      "material": "Cotton Blend",
-      "era": "2010S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 63,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16480038420867,
-      "sourceId": 16480038420867,
-      "name": "Nike T-Shirt - Small Black Cotton",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/1B3CC03C-BDD4-4985-BB2E-1B036FE0C427.webp?v=1797267741",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/1B3CC03C-BDD4-4985-BB2E-1B036FE0C427.webp?v=1797267741",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8455D629-4AAB-4A90-B21E-A0C4AB7EF9D4.webp?v=1797267741",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/FC5EFDB5-D7E5-4CBA-8BDA-4C5BB83152EA.webp?v=1797267741"
-      ],
-      "sizes": [
-        "Small"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/nike-t-shirt-mens-black-small-144613-a",
-      "brand": "Nike",
-      "material": "Cotton",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 61,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474812580227,
-      "sourceId": 16474812580227,
-      "name": "Beefy-T Hanes Graphic T-Shirt - Large Black Cotton",
-      "price": 83,
-      "sourcePrice": 49.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/78289690-1803-4831-9599-0A2771716E9C.webp?v=1796992207",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/78289690-1803-4831-9599-0A2771716E9C.webp?v=1796992207",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5E6AD713-8107-4A49-8928-1F6D4AFA6F17.webp?v=1796992207",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5280B7CA-0C76-4A14-8668-ECB2148E8B88.webp?v=1796992207"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "tee",
-      "url": "https://www.thrifted.com/products/beefy-t-hanes-t-shirt-mens-black-large-143150-a",
-      "brand": "Hanes",
-      "material": "Cotton",
-      "era": "1990S",
-      "condition": "Very Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 59,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474966950275,
-      "sourceId": 16474966950275,
-      "name": "Disney Cartoon Sweatshirt - Large Cream Cotton Blend",
-      "price": 85,
-      "sourcePrice": 51.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/AB91BD0F-E4B5-4DBA-91B9-959DF4D717AE.webp?v=1796995584",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/AB91BD0F-E4B5-4DBA-91B9-959DF4D717AE.webp?v=1796995584",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/FE7FD8A1-36DA-4C4A-8631-39F9C67C8524.webp?v=1796995584",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5274E201-5974-41F3-9C9B-94A71B527DB3.webp?v=1796995584"
-      ],
-      "sizes": [
-        "Large"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/disney-sweatshirt-mens-cream-large-140934-a",
-      "brand": "Disney",
-      "material": "Cotton Blend",
-      "era": "1980S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 58,
-      "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474781352323,
-      "sourceId": 16474781352323,
-      "name": "Interchange Columbia Jacket - Large Blue Nylon",
-      "price": 86,
-      "sourcePrice": 52.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8BC9EB84-288D-4905-B6A3-D468D4794613.webp?v=1796989274",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8BC9EB84-288D-4905-B6A3-D468D4794613.webp?v=1796989274",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/08679CDD-9C1D-44E5-A8E8-73B085BCDC06.webp?v=1796989274",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/12439581-CBDB-4868-A635-2A1AAC834949.webp?v=1796989274"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/B1EA57E3-5DA6-4825-9CEC-905C81F9728F.webp?v=1797437765",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/068F83E9-D482-4780-A48B-810DCBE6A2A1.webp?v=1797437765",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/CFFC2A64-07C8-4763-B321-28FA098551CC.webp?v=1797437766"
       ],
       "sizes": [
         "Large"
       ],
       "category": "jacket",
-      "url": "https://www.thrifted.com/products/interchange-columbia-jacket-mens-blue-large-142477-a",
-      "brand": "Columbia",
-      "material": "Nylon",
+      "url": "https://www.thrifted.com/products/dickies-jacket-mens-grey-large-145515-a",
+      "brand": "Dickies",
+      "material": "Polyester Blend",
       "era": "2000S",
       "condition": "Very Good",
       "tier": "drops",
       "status": "available",
-      "score": 55,
+      "score": 65,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.738Z",
       "soldAt": null,
       "carriedOver": false
     },
     {
-      "id": 16471858676099,
-      "sourceId": 16471858676099,
-      "name": "Missouri Russell Athletic College Sweatshirt - Large Black Cotton Blend",
-      "price": 76,
-      "sourcePrice": 42.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/5E059AD2-8BE6-4FC7-88E0-A17C28C278EE.webp?v=1796839934",
+      "id": 16483742286211,
+      "sourceId": 16483742286211,
+      "name": "Levis Hoodie - Small Black Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/0E19F897-B1B4-4A17-8E9C-DFF1C1D0CDF4.webp?v=1797436477",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/5E059AD2-8BE6-4FC7-88E0-A17C28C278EE.webp?v=1796839934",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/2466BFA4-CBD1-468A-8400-7D6BE9158D3F.webp?v=1796839934",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/296C0389-03BA-4E68-909A-1B2B15018C43.webp?v=1796839934"
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/0E19F897-B1B4-4A17-8E9C-DFF1C1D0CDF4.webp?v=1797436477",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/CA81E828-D5EA-48FE-A647-8165E91014CD.webp?v=1797436477",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/D2B1C1DB-B68D-4704-9ECA-63C92B6116C4.webp?v=1797436477"
+      ],
+      "sizes": [
+        "Small"
+      ],
+      "category": "hoodie",
+      "url": "https://www.thrifted.com/products/levis-hoodie-mens-black-small-145010-a",
+      "brand": "Levis",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 63,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16489071444355,
+      "sourceId": 16489071444355,
+      "name": "Tommy Hilfiger Sweatshirt - Large Navy Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/E5AC6179-17C8-4EEA-8765-F6F84896F733.webp?v=1797611995",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E5AC6179-17C8-4EEA-8765-F6F84896F733.webp?v=1797611995",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/19C0F43B-5B35-4D89-A670-02E2DDD6FE48.webp?v=1797611995",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/4642CBA5-4F77-4E92-9E8B-1E421E469CB1.webp?v=1797611995"
       ],
       "sizes": [
         "Large"
       ],
       "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/missouri-russell-athletic-sweatshirt-mens-black-large-144677-a",
-      "brand": "Russell Athletic",
+      "url": "https://www.thrifted.com/products/tommy-hilfiger-sweatshirt-mens-navy-large-147318-a",
+      "brand": "Tommy Hilfiger",
       "material": "Cotton Blend",
-      "era": "1990S",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 63,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474884374915,
+      "sourceId": 16474884374915,
+      "name": "Tommy Hilfiger Sweatshirt - Medium Grey Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8E902B4F-BAAE-42EA-B9A4-1E26BB6BE33F.webp?v=1796994051",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8E902B4F-BAAE-42EA-B9A4-1E26BB6BE33F.webp?v=1796994051",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E342D286-36EF-4179-830F-056BBB7E9C58.webp?v=1796994051",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/2FB7706F-8386-4B0A-AD37-2D9A0530413A.webp?v=1796994051"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/tommy-hilfiger-sweatshirt-mens-grey-medium-142356-a",
+      "brand": "Tommy Hilfiger",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Very Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 63,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474894401923,
+      "sourceId": 16474894401923,
+      "name": "Dickies Spellout Sweatshirt - Large Blue Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/65213B72-8C39-451D-8F3D-D3E191AB3306.webp?v=1796994248",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/65213B72-8C39-451D-8F3D-D3E191AB3306.webp?v=1796994248",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/BC1FB99F-28A9-4500-BCCA-95F1E4328660.webp?v=1796994247",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/7B7687D8-9ADB-4E67-8FE1-26E0E9E3BC64.webp?v=1796994248"
+      ],
+      "sizes": [
+        "Large"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/dickies-sweatshirt-mens-blue-large-142378-a",
+      "brand": "Dickies",
+      "material": "Cotton Blend",
+      "era": "2000S",
       "condition": "Good",
       "tier": "drops",
       "status": "available",
-      "score": 54,
+      "score": 61,
       "views": 0,
-      "addedAt": "2026-12-17T23:33:10.819Z",
+      "addedAt": "2026-12-22T23:33:35.738Z",
+      "soldAt": null,
+      "carriedOver": false
+    },
+    {
+      "id": 16474895516035,
+      "sourceId": 16474895516035,
+      "name": "Dickies Sweatshirt - Medium Blue Cotton Blend",
+      "price": 77,
+      "sourcePrice": 43.95,
+      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8304B560-FBFB-4CDD-A8C3-329865A1C46F.webp?v=1796994266",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/8304B560-FBFB-4CDD-A8C3-329865A1C46F.webp?v=1796994266",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/525F5749-615B-4557-A230-EA78BF50B590.webp?v=1796994266",
+        "https://cdn.shopify.com/s/files/1/0556/1841/files/E7483375-623E-481B-B883-E2423A32C11F.webp?v=1796994266"
+      ],
+      "sizes": [
+        "Medium"
+      ],
+      "category": "sweatshirt",
+      "url": "https://www.thrifted.com/products/dickies-sweatshirt-mens-blue-medium-142385-a",
+      "brand": "Dickies",
+      "material": "Cotton Blend",
+      "era": "2000S",
+      "condition": "Good",
+      "tier": "drops",
+      "status": "available",
+      "score": 56,
+      "views": 0,
+      "addedAt": "2026-12-22T23:33:35.738Z",
       "soldAt": null,
       "carriedOver": false
     },
