@@ -280,6 +280,10 @@
     {
       "sourceId": 16471858676099,
       "removedAt": "2026-12-22T23:33:35.737Z"
+    },
+    {
+      "sourceId": 16474895516035,
+      "removedAt": "2026-12-23T07:30:47.087Z"
     }
   ],
   "products": [
@@ -833,35 +837,6 @@
       "tier": "drops",
       "status": "available",
       "score": 61,
-      "views": 0,
-      "addedAt": "2026-12-22T23:33:35.738Z",
-      "soldAt": null,
-      "carriedOver": false
-    },
-    {
-      "id": 16474895516035,
-      "sourceId": 16474895516035,
-      "name": "Dickies Sweatshirt - Medium Blue Cotton Blend",
-      "price": 77,
-      "sourcePrice": 43.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/8304B560-FBFB-4CDD-A8C3-329865A1C46F.webp?v=1796994266",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/8304B560-FBFB-4CDD-A8C3-329865A1C46F.webp?v=1796994266",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/525F5749-615B-4557-A230-EA78BF50B590.webp?v=1796994266",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/E7483375-623E-481B-B883-E2423A32C11F.webp?v=1796994266"
-      ],
-      "sizes": [
-        "Medium"
-      ],
-      "category": "sweatshirt",
-      "url": "https://www.thrifted.com/products/dickies-sweatshirt-mens-blue-medium-142385-a",
-      "brand": "Dickies",
-      "material": "Cotton Blend",
-      "era": "2000S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 56,
       "views": 0,
       "addedAt": "2026-12-22T23:33:35.738Z",
       "soldAt": null,
