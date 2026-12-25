@@ -2,10 +2,6 @@
   "lastCycleAt": "2026-12-22T23:32:46.814Z",
   "removedHistory": [
     {
-      "sourceId": 16376819548547,
-      "removedAt": "2026-11-24T10:04:32.637Z"
-    },
-    {
       "sourceId": 16445794845059,
       "removedAt": "2026-11-27T23:02:21.264Z"
     },
@@ -284,6 +280,10 @@
     {
       "sourceId": 16474895516035,
       "removedAt": "2026-12-23T07:30:47.087Z"
+    },
+    {
+      "sourceId": 16359420592515,
+      "removedAt": "2026-12-25T23:32:18.135Z"
     }
   ],
   "products": [
@@ -313,36 +313,6 @@
       "score": 55,
       "views": 5,
       "addedAt": "2026-10-11T13:40:54.600Z",
-      "soldAt": null,
-      "carriedOver": false,
-      "manualPick": true
-    },
-    {
-      "id": 16359420592515,
-      "sourceId": 16359420592515,
-      "name": "Fila Checked Track Jacket - Medium White Polyester",
-      "price": 69,
-      "sourcePrice": 35.95,
-      "image": "https://cdn.shopify.com/s/files/1/0556/1841/files/F66B0EDC-9D6E-494B-B397-12D7B487286A.webp?v=1790861218",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/F66B0EDC-9D6E-494B-B397-12D7B487286A.webp?v=1790861218",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/84074C22-E81F-44D8-ADCE-3AE799B5365C.webp?v=1790861217",
-        "https://cdn.shopify.com/s/files/1/0556/1841/files/37EF93A9-203C-4D8A-B9D9-2EA3CA60749D.webp?v=1790861217"
-      ],
-      "sizes": [
-        "Medium"
-      ],
-      "category": "jacket",
-      "url": "https://www.thrifted.com/products/fila-track-jacket-mens-white-medium-119503-a",
-      "brand": "Fila",
-      "material": "Polyester",
-      "era": "2000S",
-      "condition": "Good",
-      "tier": "drops",
-      "status": "available",
-      "score": 53,
-      "views": 6,
-      "addedAt": "2026-10-12T10:38:06.053Z",
       "soldAt": null,
       "carriedOver": false,
       "manualPick": true
